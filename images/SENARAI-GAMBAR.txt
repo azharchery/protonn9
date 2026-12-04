@@ -1,0 +1,25 @@
+Letak gambar dalam folder ini dengan nama fail tepat seperti di bawah.
+Selagi gambar belum ada, laman akan tunjuk kotak kelabu dengan nama fail.
+
+LOGO
+  logo.png                 Logo Proton (putih, latar telus)
+
+BANNER PROMOSI (slider atas, nisbah 4:5)
+  banner-saga.jpg  banner-x50.jpg  banner-x70.jpg  banner-x90.jpg  banner-s70.jpg
+
+GAMBAR KERETA (latar telus atau hitam, nisbah ~16:11)
+  car-s70-rs.png  car-s70.png  car-saga.png  car-x50.png  car-x70.png  car-x90.png
+  car-emas7-phev.png  car-emas7.png  car-emas5.png
+
+EJEN
+  agent.jpg                Gambar Akmar Afiqah (nisbah 4:5)
+  agent-avatar.jpg         (pilihan) gambar bulat kecil di bucu kanan bawah
+
+LOGO BANK
+  bank-publicbank.png  bank-maybank.png  bank-hongleong.png  bank-ambank.png  bank-rhb.png
+
+HADIAH
+  free-gift.jpg            (sudah ada, nisbah 1:1)
+
+BERITA (nisbah 16:9)
+  news-1.jpg ... news-6.jpg

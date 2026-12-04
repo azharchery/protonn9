@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proton Negeri Sembilan | New Proton Cars, Promotions &amp; Test Drive</title>
+<meta name="description" content="Proton Negeri Sembilan with Akmar Afiqah, Proton Sales Advisor. December 2026 Year-End Drive Fiesta deals, rebates up to RM13,000, test drives and loan estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0b0b0c; --card:#1a1a1c; --card-2:#232326; --line-d:#2e2e32;
+  --red:#e4002b; --blue:#1fa3dc; --ink:#111; --mute:#5d6470; --grey:#f2f2f2;
+  --wa:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Kanit,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1240px,94%);margin:0 auto}
+h1,h2,h3,h4{line-height:1.15}
+.up{text-transform:uppercase}
+
+/* buttons */
+.btn-slant{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#000;font-weight:600;font-size:.9rem;padding:10px 26px;clip-path:polygon(10% 0,100% 0,90% 100%,0 100%);cursor:pointer;border:0;transition:background .2s}
+.btn-slant.dark{background:#000;color:#fff}
+.btn-slant:hover{background:var(--red);color:#fff}
+
+/* ===== header ===== */
+header{position:sticky;top:0;z-index:60;background:#000;color:#fff}
+.nav{display:flex;align-items:center;gap:30px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo img{height:38px}
+.logo .emb{width:38px;height:38px;border-radius:50%;border:2px solid #bbb;display:grid;place-items:center;font-weight:800;font-size:1rem;color:#ddd}
+.logo .txt{font-weight:700;font-size:1.35rem;letter-spacing:.12em;line-height:1}
+.logo .txt small{display:block;font-size:.55rem;font-weight:400;letter-spacing:.22em;color:#aaa;margin-top:3px}
+.menu{display:flex;gap:6px;list-style:none;margin-left:12px}
+.menu a{display:block;padding:20px 12px;font-size:.92rem;font-weight:500;border-bottom:2px solid transparent;color:#ddd}
+.menu a:hover,.menu a.on{color:#fff;border-color:#fff}
+.nav-r{margin-left:auto;display:flex;align-items:center;gap:16px}
+.calc-ic{width:36px;height:36px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;cursor:pointer;border:0}
+.calc-ic svg{width:18px;height:18px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+
+/* ===== banner slider ===== */
+.banners{background:#000;position:relative;overflow:hidden}
+.b-track{display:flex;transition:transform .6s ease}
+.b-slide{flex:0 0 33.333%;padding:0 1px}
+.b-slide img,.poster{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.poster{position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;text-align:center;padding:9% 7% 7%;
+  background:radial-gradient(120% 70% at 50% 35%,#3a1220 0,#130a1a 45%,#05060b 100%)}
+.poster::before{content:"";position:absolute;inset:0;background:radial-gradient(2px 2px at 20% 18%,#ffd36b,transparent),radial-gradient(2px 2px at 78% 12%,#ff6b8b,transparent),radial-gradient(1.5px 1.5px at 62% 24%,#fff,transparent),radial-gradient(1.5px 1.5px at 35% 9%,#8fd3ff,transparent);opacity:.9}
+.poster .p-model{font-weight:800;font-style:italic;font-size:clamp(.9rem,1.6vw,1.3rem);letter-spacing:.06em;align-self:flex-start;position:relative}
+.poster .p-title{font-weight:800;font-style:italic;font-size:clamp(1.8rem,4.2vw,3.6rem);line-height:.9;margin-top:9%;position:relative;text-shadow:0 4px 20px rgba(228,0,43,.45)}
+.poster .p-title small{display:block;font-size:.38em;letter-spacing:.2em;font-style:normal;font-weight:600;margin-bottom:6px}
+.poster .p-stage{position:relative;width:96%;margin:6% 0 4%;border-radius:12px;overflow:hidden;background:radial-gradient(70% 70% at 50% 60%,#fff 0,#cfd3da 100%)}
+.poster .p-stage img{width:100%;aspect-ratio:16/9;object-fit:contain;mix-blend-mode:multiply}
+.poster .p-save{position:relative;font-size:clamp(.7rem,1vw,.85rem);color:#ddd}
+.poster .p-save b{display:block;font-size:clamp(1.8rem,3.6vw,3rem);font-weight:800;color:#fff;line-height:1}
+.poster .p-save b small{font-size:.4em;vertical-align:top;margin-right:4px}
+.poster .p-foot{position:relative;margin-top:auto;font-size:.62rem;color:#999;align-self:stretch;display:flex;justify-content:space-between}
+.b-arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:1.3rem;cursor:pointer;z-index:2}
+.b-arrow.prev{left:14px}.b-arrow.next{right:14px}
+
+/* ===== deals (dark) ===== */
+#cars{background:var(--black);color:#fff;padding:44px 0 56px}
+.deal-head{display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:28px}
+.deal-head .line{font-size:.85rem;color:#aaa;display:flex;align-items:center;gap:8px}
+.deal-head .line b{color:#fff}
+.deal-head .dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(228,0,43,.25)}
+.tabs{display:flex;gap:4px;background:#1c1c1f;border:1px solid var(--line-d);border-radius:999px;padding:4px}
+.tab{background:none;border:0;color:#bbb;padding:7px 16px;border-radius:999px;cursor:pointer;font-size:.85rem;font-weight:500}
+.tab span{opacity:.6;margin-left:3px}
+.tab.on{background:#fff;color:#000}
+.deals{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.deal{background:linear-gradient(180deg,var(--card-2),var(--card));border:1px solid var(--line-d);border-radius:22px;padding:16px 18px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.deal .badges{position:absolute;top:14px;left:14px;display:flex;gap:6px;z-index:2}
+.badge{font-size:.68rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--red);color:#fff}
+.badge.new{background:#fff;color:#000}
+.deal .wordmark{margin-top:26px;font-weight:800;font-style:italic;font-size:1.5rem;letter-spacing:.04em;line-height:1}
+.deal .wordmark .p{font-size:.62em;letter-spacing:.14em;font-style:normal;font-weight:600;margin-right:6px;vertical-align:middle}
+.deal .wordmark .rs{color:var(--red)}
+.deal .stage{width:100%;margin:12px 0 10px;border-radius:14px;background:radial-gradient(75% 80% at 50% 55%,#fff 0,#d3d6dc 100%);overflow:hidden}
+.deal .stage img{width:100%;aspect-ratio:16/9;object-fit:contain;mix-blend-mode:multiply}
+.deal .stage .ph{aspect-ratio:16/9;display:grid;place-items:center;color:#777;font-weight:700;letter-spacing:.1em}
+.deal .cardpic{width:100%;margin:22px 0 6px}
+.deal .cardpic>img{width:100%;aspect-ratio:9/5;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+.deal .cardpic.ev img{width:100%;aspect-ratio:16/8;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+.deal .meta{font-size:.82rem;color:#aaa}
+.deal .otr{font-size:.75rem;color:#888;margin-top:8px}
+.deal .otr s{color:#999}
+.deal .now{font-size:1.65rem;font-weight:600;line-height:1.15}
+.pills{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.pill{font-size:.72rem;padding:4px 10px;border-radius:999px;background:#2a2a2e;color:#ccc}
+.pill.r{background:rgba(228,0,43,.18);color:#ff6b84}
+.pill b{color:#fff}
+.deal .extra{font-size:.78rem;color:#bbb;margin-top:12px;max-width:280px}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.chip{background:#2a2a2e;border:1px solid #38383d;color:#ccc;border-radius:999px;padding:6px 14px;font-size:.8rem;cursor:pointer}
+.chip.on{background:#fff;color:#000;border-color:#fff}
+.deal .acts{display:flex;gap:10px;width:100%;margin-top:auto;padding-top:18px}
+.wa-btn{flex:0 0 42px;height:42px;border-radius:50%;background:#2a2a2e;display:grid;place-items:center;color:#fff}
+.wa-btn:hover{background:var(--wa)}
+.wa-btn svg{width:18px;height:18px;fill:currentColor}
+.td-btn{flex:1;height:42px;border-radius:999px;background:#fff;color:#000;font-weight:600;font-size:.86rem;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;border:0}
+.td-btn:hover{background:#e9e9e9}
+.fine{text-align:center;font-size:.72rem;color:#888;max-width:760px;margin:34px auto 0}
+
+/* ===== agent ===== */
+#agent{padding:70px 0}
+.agent{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:center}
+.agent .photo{width:100%;max-width:470px;aspect-ratio:4/5;object-fit:cover;margin:0 auto}
+.ph{display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(45deg,#eee 0 12px,#e6e6e6 12px 24px);color:#888;font-size:.85rem;font-weight:500;padding:12px}
+.agent .role{font-weight:600;font-size:.95rem}
+.agent h2{font-size:clamp(2.6rem,5.4vw,4.2rem);font-weight:600;color:var(--blue);text-transform:uppercase;line-height:1;margin:4px 0 16px}
+.agent p{font-size:.95rem;margin-bottom:14px;color:#222}
+.agent .count{font-size:3.6rem;font-weight:600;color:var(--blue);line-height:1;margin-top:20px}
+.agent .count-l{font-weight:500}
+.agent .acts{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+
+/* ===== process ===== */
+#process{background:var(--grey);padding:64px 0;text-align:center}
+#process .kick{font-weight:600;font-size:.95rem;text-transform:uppercase}
+#process h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:600;text-transform:uppercase;max-width:620px;margin:14px auto 12px}
+#process .sub{font-size:.95rem}
+.steps{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:14px;align-items:center;margin-top:36px}
+.step{background:#fff;padding:34px 22px;height:100%;display:flex;flex-direction:column;align-items:center}
+.step svg{width:46px;height:46px;margin-bottom:22px;stroke:#111;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.step h4{font-size:.95rem;font-weight:600;text-transform:uppercase;margin-bottom:10px}
+.step p{font-size:.82rem;color:#333}
+.chev{font-size:2rem;font-weight:300;color:#111}
+.banks{display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:24px;margin-top:44px}
+.bank img{height:34px;object-fit:contain}
+.bank .ph{background:none;color:#333;font-weight:700;font-size:1.05rem;padding:0}
+
+/* ===== merchandise ===== */
+#gift{padding:70px 0}
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.gift .g-img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.gift h2{font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:600;text-transform:uppercase;line-height:1.35}
+.gift .lead{margin:6px 0 18px}
+.gift h4{font-weight:600;text-transform:uppercase;font-size:.95rem;margin-bottom:10px}
+.gift ul{margin:0 0 24px 18px;font-size:.88rem;display:grid;gap:6px}
+
+/* ===== customers ===== */
+#customers{padding:30px 0 70px;text-align:center}
+#customers h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:600;max-width:640px;margin:0 auto 14px}
+#customers .sub{max-width:760px;margin:0 auto 36px;font-size:.95rem}
+.marquee{overflow:hidden;width:min(1240px,94%);margin:0 auto;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.m-track{display:flex;gap:8px;width:max-content;animation:scroll 50s linear infinite}
+.marquee:hover .m-track{animation-play-state:paused}
+.m-track img,.m-track .ph{width:300px;aspect-ratio:4/5;object-fit:cover;border-radius:6px;flex:0 0 auto}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ===== contact ===== */
+#contact{padding:20px 0 70px}
+#contact h2{text-align:center;font-size:clamp(1.6rem,3vw,2.3rem);font-weight:600;text-transform:uppercase;margin-bottom:36px}
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start;max-width:1100px;margin:0 auto}
+.c-list{list-style:none;display:grid;gap:26px;padding:20px 0 0 40px}
+.c-list li{display:flex;gap:20px;align-items:flex-start;font-size:.92rem}
+.c-list svg{width:22px;height:22px;flex:0 0 22px;fill:#111}
+.c-list .wa-line{color:#0a8f3c;font-weight:600;display:inline-block;margin-top:4px}
+.map{width:100%;height:320px;border:0}
+
+/* ===== news ===== */
+#news{padding:20px 0 90px}
+#news h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:600;text-transform:uppercase}
+#news .all{display:inline-block;font-weight:600;text-decoration:underline;text-underline-offset:4px;margin:6px 0 20px;cursor:pointer}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.post .thumb{width:100%;aspect-ratio:16/9;object-fit:cover}
+.post .thumb.ph{color:#fff;background:linear-gradient(135deg,#0c1a3a,#1b4a8a);font-weight:700;font-style:italic;font-size:1.4rem}
+.post h4{font-size:1rem;font-weight:600;margin:12px 0 6px}
+.post p{font-size:.82rem;color:var(--mute)}
+.post a{display:inline-block;margin-top:8px;font-size:.82rem;font-weight:600;color:var(--blue)}
+
+/* ===== footer ===== */
+footer{background:#000;color:#fff;padding:50px 0 30px}
+.f-grid{display:grid;grid-template-columns:1.3fr .8fr 1.2fr;gap:40px;max-width:1100px;margin:0 auto}
+footer h4{font-size:1.05rem;font-weight:600;text-transform:uppercase;margin-bottom:16px}
+footer p,footer li{font-size:.84rem;font-weight:500}
+footer ul{list-style:none;display:grid;gap:14px}
+footer ul.links a{text-transform:uppercase}
+footer a:hover{color:var(--blue)}
+.copy{text-align:center;font-size:.75rem;margin-top:44px;color:#ccc}
+
+/* ===== floating + modals ===== */
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.float-wa svg{width:30px;height:30px;fill:#fff}
+.modal{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.m-box{background:#fff;border-radius:18px;width:min(480px,100%);max-height:92vh;overflow:auto;padding:28px;position:relative}
+.m-box h3{font-size:1.4rem;font-weight:600;margin-bottom:4px}
+.m-box>p{font-size:.88rem;color:var(--mute);margin-bottom:18px}
+.x{position:absolute;top:12px;right:14px;background:none;border:0;font-size:1.6rem;cursor:pointer;line-height:1}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.82rem;font-weight:500;margin-bottom:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,select{width:100%;padding:11px 13px;border:1px solid #ddd;border-radius:10px;font:inherit;font-size:.92rem;background:#fff}
+input[type=range]{padding:0;accent-color:var(--red)}
+.rv-v{float:right;font-weight:600}
+.result{background:#000;color:#fff;border-radius:12px;padding:18px;margin-top:6px}
+.result small{color:#aaa}
+.result .big{font-size:2rem;font-weight:600;line-height:1.2}
+.result .rows{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:.82rem;color:#ccc;margin-top:8px}
+.send{width:100%;height:46px;border:0;border-radius:999px;background:var(--wa);color:#fff;font-weight:600;font-size:.95rem;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+.send svg{width:18px;height:18px;fill:#fff}
+
+/* ===== responsive ===== */
+@media (max-width:1000px){
+  .deals{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}.chev{display:none}
+  .agent,.gift,.contact{grid-template-columns:1fr;gap:34px}
+  .c-list{padding-left:0}
+  .news{grid-template-columns:1fr 1fr}
+  .b-slide{flex-basis:50%}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:66px;left:0;right:0;background:#000;flex-direction:column;margin:0;padding:8px 3% 16px}
+  .menu.open{display:flex}
+  .nav-r .btn-slant{display:none}
+}
+@media (max-width:620px){
+  .deals,.news,.steps,.f-grid{grid-template-columns:1fr}
+  .b-slide{flex-basis:100%}
+  .m-track img,.m-track .ph{width:230px}
+  .row2{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.m-track{animation:none}.b-track{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <nav class="wrap nav">
+    <a href="#top" class="logo" aria-label="Proton Negeri Sembilan home">
+      <img src="images/logo.png" alt="Proton" onerror="this.outerHTML='<span class=emb>P</span><span class=txt>PROTON<small>NEGERI SEMBILAN</small></span>'">
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#cars" class="on">Car Models</a></li>
+      <li><a href="#agent">Sales Agent</a></li>
+      <li><a href="#news">News &amp; Promotions</a></li>
+      <li><a href="#contact">Contacts</a></li>
+    </ul>
+    <div class="nav-r">
+      <button class="calc-ic" aria-label="Loan calculator" onclick="openModal('calcModal')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h.01M15.5 18h.01"/></svg>
+      </button>
+      <button class="btn-slant" onclick="openModal('bookModal')">Book A Test Drive</button>
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ===== PROMO BANNERS ===== -->
+<section class="banners" aria-label="Current promotions">
+  <div class="b-track" id="bTrack"></div>
+  <button class="b-arrow prev" aria-label="Previous" onclick="bGo(-1)">‹</button>
+  <button class="b-arrow next" aria-label="Next" onclick="bGo(1)">›</button>
+</section>
+
+<!-- ===== DEALS ===== -->
+<section id="cars">
+  <div class="wrap">
+    <div class="deal-head">
+      <div class="line"><span class="dot"></span><b>Year-End Drive Fiesta</b> · Save up to RM 13,000 · Until 31 Dec 2026</div>
+      <div class="tabs" id="tabs"></div>
+    </div>
+    <div class="deals" id="deals"></div>
+    <p class="fine">Prices are on-the-road (OTR) for Peninsular Malaysia with estimated insurance. Rebates are valid until 31 December 2026. Trade-in rebates and year-end bonuses depend on eligibility; terms and conditions apply. *Monthly instalments are estimates based on a 10% down payment over 9 years at 3.0% flat interest, subject to bank approval.</p>
+  </div>
+</section>
+
+<!-- ===== SALES AGENT ===== -->
+<section id="agent">
+  <div class="wrap agent">
+    <img class="photo" src="images/agent.jpg" alt="Akmar Afiqah, Proton Sales Advisor" onerror="this.outerHTML='<div class=\'photo ph\'>Agent photo<br>images/agent.jpg</div>'">
+    <div>
+      <p class="role">PROTON SALES ADVISOR:</p>
+      <h2>Akmar Afiqah</h2>
+      <p>Akmar Afiqah is a Proton Sales Advisor serving customers across Negeri Sembilan from Proton Sendayan 3S, LHM One Stop Car Service Centre (M) Sdn. Bhd. in Bandar Sri Sendayan, Seremban. Customers know her for straight answers, solid product knowledge and taking the time to match each buyer with the right model, variant and budget.</p>
+      <p>She looks after the whole journey in one conversation: the first enquiry, the test drive, your loan application, trade-in, registration and the day you collect your keys. After delivery, service and spare parts are in the same 3S centre, so you always know where to go.</p>
+      <div id="countBox" hidden>
+        <div class="count"><span id="count">0</span>+</div>
+        <div class="count-l">Happy Clients</div>
+      </div>
+      <div class="acts">
+        <a class="btn-slant dark js-wa" data-msg="Hi Akmar, I'm interested in a Proton.">WhatsApp Akmar</a>
+        <a class="btn-slant dark" href="tel:+60196885030">Call 019-688 5030</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section id="process">
+  <div class="wrap">
+    <p class="kick">Proton Negeri Sembilan: New Proton Cars, Promotions and Test Drives</p>
+    <h2>Four easy steps to drive home your new Proton</h2>
+    <p class="sub">Here is how buying your Proton with Akmar works, from documents to delivery.</p>
+    <div class="steps">
+      <div class="step">
+        <svg viewBox="0 0 48 48"><path d="M14 8h14l8 8v24H14z"/><path d="M28 8v8h8"/><path d="M8 22h32v16a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z"/><path d="M19 30h10"/></svg>
+        <h4>Send Documents</h4>
+        <p>IC, 3 months of payslips, or SSM and 3 months of bank statements if you run a business. A WhatsApp photo is fine.</p>
+      </div>
+      <div class="chev">›</div>
+      <div class="step">
+        <svg viewBox="0 0 48 48"><path d="M12 6h18l6 6v30H12z"/><path d="M17 16h12M17 21h14M17 26h14"/><circle cx="31" cy="35" r="6"/><path d="M28.5 35l2 2 3.5-4"/></svg>
+        <h4>Loan Approval</h4>
+        <p>Akmar submits your application to the banks to find you the best rate. Approval usually takes around 1 working day.</p>
+      </div>
+      <div class="chev">›</div>
+      <div class="step">
+        <svg viewBox="0 0 48 48"><rect x="12" y="4" width="18" height="34" rx="3"/><path d="M18 33h6"/><circle cx="34" cy="27" r="9"/><path d="M34 22v10M31.5 24.5c0-1.2 1.1-2 2.5-2s2.5.8 2.5 2-1.1 1.7-2.5 2-2.5.8-2.5 2 1.1 2 2.5 2 2.5-.8 2.5-2"/><path d="M8 16l6-3M8 20l6 3"/></svg>
+        <h4>Down Payment</h4>
+        <p>Go for zero down payment where eligible, or put down any amount you like to lower the monthly instalment.</p>
+      </div>
+      <div class="chev">›</div>
+      <div class="step">
+        <svg viewBox="0 0 48 48"><path d="M8 28l4-10a3 3 0 0 1 3-2h18a3 3 0 0 1 3 2l4 10"/><rect x="6" y="28" width="36" height="9" rx="2"/><path d="M10 37v4M38 37v4"/><circle cx="13" cy="32.5" r="1.5"/><circle cx="35" cy="32.5" r="1.5"/></svg>
+        <h4>Collect Your Proton</h4>
+        <p>Selected models are in stock and ready. Collect at the showroom, or ask Akmar about delivery to you.</p>
+      </div>
+    </div>
+    <div class="banks" id="banks"></div>
+  </div>
+</section>
+
+<!-- ===== MERCHANDISE ===== -->
+<section id="gift">
+  <div class="wrap gift">
+    <img class="g-img" src="images/merchandise.jpg" alt="Proton merchandise gift set" onerror="this.outerHTML='<div class=\'g-img ph\'>Merchandise photo<br>images/merchandise.jpg</div>'">
+    <div>
+      <h2>Free Proton merchandise with your new car at Proton Negeri Sembilan</h2>
+      <p class="lead">Buy your Proton with Akmar and take home an exclusive Proton gift set.</p>
+      <h4>Gift set includes:</h4>
+      <ul>
+        <li>Proton Umbrella</li><li>Proton Recycle Bag</li><li>Proton Pen</li><li>Proton Flask</li>
+        <li>Proton Keychain</li><li>Proton Reflective Sun Shade</li><li>Car Phone Holder</li><li>Car Air Freshener</li>
+      </ul>
+      <a href="#cars" class="btn-slant dark">Explore Car Models</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CUSTOMERS ===== -->
+<section id="customers">
+  <h2>Happy Customers, Trusted Service at Proton Negeri Sembilan</h2>
+  <p class="sub">Families across Negeri Sembilan have driven home their new Proton with Akmar. Here are a few of their delivery days.</p>
+  <div class="marquee"><div class="m-track" id="mTrack"></div></div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact Details</h2>
+    <div class="contact">
+      <ul class="c-list">
+        <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+          <div><a href="tel:+60196885030">+6019-688 5030</a><br><a class="wa-line js-wa" data-msg="Hi Akmar, I'm interested in a Proton.">WhatsApp now →</a></div></li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+          <a href="mailto:akmar@protonsendayan.com.my">akmar@protonsendayan.com.my</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/></svg>
+          <span>Proton Sendayan 3S, LHM One Stop Car Service Centre (M) Sdn. Bhd.<br>No. 1 &amp; 2, Jalan Techvalley 1/1, Bandar Sri Sendayan, 71950 Seremban, Negeri Sembilan.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 0-9 9c0 2.6 1.1 4.9 2.9 6.5-.2.9-.8 1.8-1.9 2.5 1.8.3 3.4-.2 4.5-1a9 9 0 1 0 3.5-17zm-3 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm6 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm-6.5 3h7a3.5 3.5 0 0 1-7 0z"/></svg>
+          <a target="_blank" rel="noopener" href="https://waze.com/ul?q=Proton%20Sendayan%203S%20Jalan%20Techvalley%201%2F1%20Bandar%20Sri%20Sendayan&amp;navigate=yes">Navigate with Waze →</a></li>
+      </ul>
+      <iframe class="map" loading="lazy" title="Map to Proton Sendayan 3S" src="https://maps.google.com/maps?q=Jalan+Techvalley+1%2F1+Bandar+Sri+Sendayan+71950+Seremban&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWS ===== -->
+<section id="news">
+  <div class="wrap">
+    <h2>Catch Up On Our Latest News</h2>
+    <a class="all js-wa" data-msg="Hi Akmar, may I know the latest Proton promotion?">ASK ABOUT THE LATEST PROMO</a>
+    <div class="news" id="newsGrid"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap f-grid">
+    <div>
+      <a href="#top" class="logo" style="margin-bottom:16px"><img src="images/logo.png" alt="Proton" onerror="this.outerHTML='<span class=emb>P</span><span class=txt>PROTON<small>NEGERI SEMBILAN</small></span>'"></a>
+      <p>Akmar Afiqah, Proton Sales Advisor serving Negeri Sembilan from Proton Sendayan 3S, Bandar Sri Sendayan, Seremban.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="links">
+        <li><a href="#cars">Car Models</a></li>
+        <li><a href="#agent">Sales Agent</a></li>
+        <li><a href="#news">News &amp; Promotion</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacts</h4>
+      <ul>
+        <li><a href="tel:+60196885030">+6019-688 5030</a></li>
+        <li><a href="mailto:akmar@protonsendayan.com.my">akmar@protonsendayan.com.my</a></li>
+        <li>No. 1 &amp; 2, Jalan Techvalley 1/1, Bandar Sri Sendayan, 71950 Seremban, Negeri Sembilan.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">All Rights Reserved © 2026 Proton Negeri Sembilan · Akmar Afiqah</p>
+</footer>
+
+<!-- ===== MODALS ===== -->
+<div class="modal" id="calcModal" onclick="if(event.target===this)closeModal(this.id)">
+  <div class="m-box">
+    <button class="x" aria-label="Close" onclick="closeModal('calcModal')">×</button>
+    <h3>Loan Calculator</h3>
+    <p>A flat-rate estimate, the way hire-purchase loans are quoted in Malaysia.</p>
+    <div class="field"><label for="cModel">Model</label><select id="cModel"></select></div>
+    <div class="field"><label for="cPrice">Car price (RM)</label><input id="cPrice" type="number" min="0" step="100"></div>
+    <div class="field"><label for="cDown">Down payment <span class="rv-v" id="cDownV"></span></label><input id="cDown" type="range" min="0" max="50" value="10"></div>
+    <div class="row2">
+      <div class="field"><label for="cRate">Interest (% p.a.)</label><input id="cRate" type="number" min="0" max="10" step="0.05" value="3.0"></div>
+      <div class="field"><label for="cYears">Tenure (years)</label><select id="cYears"><option>5</option><option>7</option><option selected>9</option></select></div>
+    </div>
+    <div class="result">
+      <small>Estimated monthly instalment</small>
+      <div class="big" id="cOut">RM 0</div>
+      <div class="rows"><span>Down payment</span><span id="cDp"></span><span>Loan amount</span><span id="cLoan"></span><span>Total interest</span><span id="cInt"></span></div>
+    </div>
+    <button class="send" style="margin-top:16px" onclick="sendCalc()"><span class="wa-holder"></span>Send this to Akmar</button>
+  </div>
+</div>
+
+<div class="modal" id="bookModal" onclick="if(event.target===this)closeModal(this.id)">
+  <form class="m-box" onsubmit="return bookTD(event)">
+    <button type="button" class="x" aria-label="Close" onclick="closeModal('bookModal')">×</button>
+    <h3>Book A Test Drive</h3>
+    <p>Akmar will reply on WhatsApp to confirm your slot.</p>
+    <div class="field"><label for="bName">Full name</label><input id="bName" required autocomplete="name"></div>
+    <div class="field"><label for="bPhone">Phone number</label><input id="bPhone" type="tel" required autocomplete="tel" placeholder="01x-xxx xxxx"></div>
+    <div class="field"><label for="bModel">Model</label><select id="bModel"></select></div>
+    <div class="row2">
+      <div class="field"><label for="bDate">Preferred date</label><input id="bDate" type="date"></div>
+      <div class="field"><label for="bTime">Time</label><select id="bTime"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+    </div>
+    <button class="send" type="submit"><span class="wa-holder"></span>Send on WhatsApp</button>
+  </form>
+</div>
+
+<a class="float-wa js-wa" data-msg="Hi Akmar, I'm interested in a Proton." aria-label="WhatsApp Akmar"><svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm5.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.8-.9-3.2-2.4-3.9-3.4-.2-.3 0-.5.1-.6l.7-1c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<script>
+/* ======================= SETTINGS (edit here) ======================= */
+const AGENT = { name: "Akmar", phone: "60196885030" };
+const HAPPY_CLIENTS = 0;   /* set e.g. 100 to show "100+ Happy Clients"; 0 hides it */
+
+/* Promo banners. Put the poster file (4:5) in /images. Until it exists, a poster is drawn automatically. */
+const BANNERS = [
+  {file:"banner-fiesta.jpg", model:"PROTON",        car:"saga-snow-white-depan.webp",  save:"13,000", label:"Total savings up to"},
+  {file:"banner-s70rs.jpg",  model:"PROTON S70 RS", car:"s70rs-armour-silver-depan.webp", save:"5,000", label:"Launch rebate"},
+  {file:"banner-saga.jpg",   model:"PROTON SAGA",   car:"saga-snow-white-depan.webp",  save:"1,800",  label:"Total savings up to"},
+  {file:"banner-x50.jpg",    model:"PROTON X50",    car:"x50-snow-white-depan.webp",   save:"13,000", label:"Total savings up to"},
+  {file:"banner-x90.jpg",    model:"PROTON X90",    car:"x90-snow-white-depan.webp",   save:"9,000",  label:"Total savings up to"},
+  {file:"banner-s70.jpg",    model:"PROTON S70",    car:"s70-snow-white-depan.webp",   save:"10,000", label:"Total savings up to"},
+];
+
+/* Car deals */
+const CARS = [
+  {name:"S70", card:"card-s70rs.png", rs:true, img:"s70rs-armour-silver-depan.webp", type:"Sedan", seats:5, isNew:true, save:"Save RM 5,000", otr:83328.70, now:78328.70, rebate:"RM 5,000 rebate", trims:["Premium","Sportline"]},
+  {card:"card-s70.png", name:"S70", img:"s70-snow-white-depan.webp", type:"Sedan", seats:5, save:"Save up to RM 10,000", now:61960, extra:"Plus up to RM 1,000 trade-in rebate and RM 2,000 year-end bonus", trims:["Lite","Prime","Premium","Flagship","Flagship X"]},
+  {card:"card-saga.png", name:"Saga", img:"saga-snow-white-depan.webp", type:"Sedan", seats:5, save:"Save up to RM 1,800", otr:40382.50, now:39882.50, rebate:"RM 500 rebate", extra:"Plus up to RM 300 trade-in rebate and RM 1,000 year-end bonus", trims:["Standard","Executive","Premium"]},
+  {card:"card-x50.png", name:"X50", img:"x50-snow-white-depan.webp", type:"SUV", seats:5, save:"Save up to RM 13,000", otr:92639.05, now:85639.05, rebate:"RM 7,000 rebate", extra:"Plus up to RM 2,000 trade-in rebate and RM 2,000 year-end bonus", trims:["Executive","Premium","Flagship"]},
+  {card:"card-x70.png", name:"X70", img:"x70-snow-white-depan.webp", type:"SUV", seats:5, save:"Save up to RM 13,000", otr:109916.42, now:102916.42, rebate:"RM 7,000 rebate", extra:"Plus up to RM 2,000 trade-in rebate and RM 2,000 year-end bonus", trims:["Executive","Premium"]},
+  {card:"card-x90.png", name:"X90", img:"x90-snow-white-depan.webp", type:"SUV", seats:7, save:"Save up to RM 9,000", otr:109720.50, now:102720.50, rebate:"RM 7,000 rebate", extra:"Plus up to RM 2,000 trade-in rebate", trims:["Lite","Prime","Prime X"]},
+  /* e.MAS prices from emas.proton.com: on-the-road without insurance. img = local file in /images, url = copy on emas.proton.com used until the local file exists */
+  {name:"e.MAS 7", type:"e.MAS", body:"Electric SUV", seats:5, badge:"RM 7,000 launch rebate", priceNote:"OTR without insurance, incl. RM 7,000 Special Launch Rebate", variants:[
+    {t:"Prime",        price:96800,  img:"emas7-prime.png",        url:"https://emas.proton.com/wp-content/uploads/2024/12/eMAS7_PRIME.png",                    spec:"345 km range (WLTP) · 49.52 kWh battery · 18\" alloys · Level 2 ADAS"},
+    {t:"Premium",      price:112800, img:"emas7-premium.png",      url:"https://emas.proton.com/wp-content/uploads/2024/12/eMAS7_PREMIUM.png",                  spec:"410 km range (WLTP) · 60.22 kWh battery · 19\" alloys · head-up display · ventilated seats"},
+    {t:"Premium Plus", price:118800, img:"emas7-premium-plus.png", url:"https://emas.proton.com/wp-content/uploads/2026/05/eMAS-7-Premium-Plus-Platinum-Silver.png", spec:"450 km range (WLTP) · 68.39 kWh battery · massage seats · passenger leg rest"}]},
+  {name:"e.MAS 7 PHEV", type:"e.MAS", body:"Plug-in hybrid SUV", seats:5, badge:"Special launch price", priceNote:"Special launch price, OTR without insurance", variants:[
+    {t:"Prime",        price:105800, img:"emas7phev-prime.png",        url:"https://emas.proton.com/wp-content/uploads/2026/01/Prime-Lithium-White.png",          spec:"105 km EV range · 1,000 km combined range · 0-100 km/h in 8.0s · 6 airbags"},
+    {t:"Premium",      price:119800, img:"emas7phev-premium.png",      url:"https://emas.proton.com/wp-content/uploads/2026/01/Premium-Obsidian-Black.png",       spec:"19\" alloys · ventilated massage seats · 16-speaker Flyme sound · 360° camera · HUD"},
+    {t:"Premium Plus", price:125800, img:"emas7phev-premium-plus.png", url:"https://emas.proton.com/wp-content/uploads/2026/01/Premium-Plus-Aquamarine-Blue.png", spec:"170 km EV range · 1,065 km combined range · 60 kW DC charging · panoramic sunroof"}]},
+  {name:"e.MAS 5", type:"e.MAS", body:"Electric hatchback", seats:5, badge:"Special launch price", priceNote:"Special launch price, OTR without insurance", variants:[
+    {t:"Prime",   price:56800, img:"emas5-prime.png",   url:"https://emas.proton.com/wp-content/uploads/2026/07/e.MAS-5-Prime-2026-1.png", spec:"225 km range (WLTP) · 30.12 kWh CATL battery · 14.6\" display · 6 airbags"},
+    {t:"Premium", price:69800, img:"emas5-premium.png", url:"https://emas.proton.com/wp-content/uploads/2025/10/emas5-premium-car-1.png",  spec:"325 km range (WLTP) · 40.16 kWh battery · 360° camera · ADAS · powered tailgate"}]},
+];
+const OTHER = [{name:"Persona", price:49401.60},{name:"Iriz", price:44275.75}];
+
+const BANKS = [["bank-publicbank.png","Public Bank"],["bank-maybank.png","Maybank"],["bank-hongleong.png","Hong Leong Bank"],["bank-ambank.png","AmBank"],["bank-rhb.png","RHB"]];
+const CUSTOMERS = 9;  /* images/customer-1.jpg ... customer-9.jpg */
+const NEWS = [
+  ["December Promo 2026: Save Up to RM13,000 at Proton Negeri Sembilan","How the Year-End Drive Fiesta rebates, trade-in rebates and bonuses add up on the S70, Saga, X50, X70 and X90."],
+  ["Proton S70 RS: What's New Over the Regular S70","The sportier styling, equipment and pricing of the S70 RS, and who it suits best."],
+  ["Proton Monthly Instalments 2026: Every Model","Estimated monthly payments from the Saga to the X90, so you can plan before you visit."],
+];
+
+/* ======================= HELPERS ======================= */
+const $ = id => document.getElementById(id);
+const rm = (n,d=2) => "RM " + n.toLocaleString("en-MY",{minimumFractionDigits:d,maximumFractionDigits:d});
+const wa = msg => `https://api.whatsapp.com/send?phone=${AGENT.phone}&text=${encodeURIComponent(msg)}`;
+const monthly = p => p*0.9*(1+0.03*9)/108;
+const WA_SVG = document.querySelector(".float-wa svg").outerHTML;
+const fullName = c => c.rs ? "S70 RS" : c.name;
+function pic(src, alt, cls, fallback){
+  const i = document.createElement("img");
+  i.src = "images/" + src; i.alt = alt; i.loading = "lazy"; if (cls) i.className = cls;
+  i.onerror = () => { const el = typeof fallback === "function" ? fallback() : Object.assign(document.createElement("div"), {className:(cls?cls+" ":"")+"ph", innerHTML:fallback||alt}); i.replaceWith(el); };
+  return i;
+}
+
+/* ======================= BANNERS ======================= */
+const bTrack = $("bTrack");
+BANNERS.forEach(b => {
+  const s = document.createElement("div"); s.className = "b-slide";
+  s.append(pic(b.file, b.model + " promotion", "", () => {
+    const p = document.createElement("div"); p.className = "poster";
+    p.innerHTML = `<div class="p-model">${b.model}</div>
+      <div class="p-title"><small>YEAR-END</small>DRIVE<br>FIESTA</div>
+      <div class="p-stage"><img src="images/${b.car}" alt=""></div>
+      <div class="p-save">${b.label}<b><small>RM</small>${b.save}</b></div>
+      <div class="p-foot"><span>Proton Negeri Sembilan</span><span>*Terms and conditions apply</span></div>`;
+    return p;
+  }));
+  bTrack.append(s);
+});
+const perView = () => innerWidth <= 620 ? 1 : innerWidth <= 1000 ? 2 : 3;
+let bi = 0, bTimer;
+function bGo(d){
+  const max = Math.max(0, BANNERS.length - perView());
+  bi = bi + d > max ? 0 : bi + d < 0 ? max : bi + d;
+  bTrack.style.transform = `translateX(-${bi * 100 / perView()}%)`;
+  clearInterval(bTimer); bTimer = setInterval(() => bGo(1), 5000);
+}
+addEventListener("resize", () => bGo(0)); bGo(0);
+
+/* ======================= DEALS ======================= */
+const tabs = $("tabs"), grid = $("deals");
+["All","Sedan","SUV","e.MAS"].forEach((t,i) => {
+  const n = t === "All" ? CARS.filter(c=>!c.variants).length : CARS.filter(c=>c.type===t).length;
+  const b = document.createElement("button"); b.className = "tab" + (i ? "" : " on");
+  b.innerHTML = `${t}<span>${n}</span>`;
+  b.onclick = () => { [...tabs.children].forEach(x=>x.classList.remove("on")); b.classList.add("on"); render(t); };
+  tabs.append(b);
+});
+function render(f){
+  grid.innerHTML = "";
+  CARS.filter(c => f === "All" ? !c.variants : c.type === f).forEach(c => {
+    if (c.variants) return grid.append(evCard(c));
+    const name = fullName(c), el = document.createElement("article"); el.className = "deal";
+    const badges = (c.isNew ? '<span class="badge new">New</span>' : "") + (c.save ? `<span class="badge">${c.save}</span>` : "");
+    const mark = c.name.startsWith("e.MAS") ? `<span class="p">PROTON</span>${c.name.toUpperCase()}` : `<span class="p">PROTON</span>${c.name.toUpperCase()}${c.rs ? ' <span class="rs">RS</span>' : ""}`;
+    if (c.card){
+      el.innerHTML = `<div class="badges">${badges}</div><div class="cardpic"></div>`;
+      el.querySelector(".cardpic").append(pic(c.card, "Proton " + name, "", () => {
+        const w = document.createElement("div"); w.innerHTML = `<div class="wordmark">${mark}</div><div class="stage"><img src="images/${c.img}" alt="Proton ${name}"></div>`; return w;
+      }));
+    } else {
+      el.innerHTML = `<div class="badges">${badges}</div><div class="wordmark">${mark}</div><div class="stage"></div>`;
+      el.querySelector(".stage").append(pic(c.img, "Proton " + name, "", `<div class="ph">PROTON ${name.toUpperCase()}</div>`));
+    }
+    el.insertAdjacentHTML("beforeend", `<div class="meta">${c.type === "e.MAS" ? "EV" : c.type} · ${c.seats} seats</div>
+      ${c.ask ? `<div class="otr">Price</div><div class="now">Ask Akmar</div>` :
+        `<div class="otr">${c.otr ? `OTR <s>${rm(c.otr)}</s>` : "OTR price"}</div><div class="now">${rm(c.now)}</div>
+         <div class="pills">${c.rebate ? `<span class="pill r">${c.rebate}</span>` : ""}<span class="pill">Est. <b>${rm(monthly(c.now),0)}</b> / month*</span></div>`}
+      ${c.extra ? `<p class="extra">${c.extra}</p>` : ""}
+      <div class="chips">${c.trims.map((t,i)=>`<button class="chip${i?"":" on"}" data-t="${t}">${t}</button>`).join("")}</div>
+      <div class="acts">
+        <a class="wa-btn" target="_blank" rel="noopener" aria-label="WhatsApp about Proton ${name}">${WA_SVG}</a>
+        <button class="td-btn">Book a test drive <span>→</span></button>
+      </div>`);
+    const waBtn = el.querySelector(".wa-btn");
+    const setWA = t => waBtn.href = wa(`Hi ${AGENT.name}, may I know more about the Proton ${name} ${t}?`);
+    setWA(c.trims[0]);
+    el.querySelectorAll(".chip").forEach(ch => ch.onclick = () => { el.querySelectorAll(".chip").forEach(x=>x.classList.remove("on")); ch.classList.add("on"); setWA(ch.dataset.t); });
+    el.querySelector(".td-btn").onclick = () => { $("bModel").value = name; openModal("bookModal"); };
+    grid.append(el);
+  });
+}
+
+/* e.MAS card: price, picture and spec change with the selected variant */
+function evPic(v){
+  const i = pic(v.img, "Proton e.MAS " + v.t, "", () => {
+    const r = document.createElement("img"); r.src = v.url; r.alt = i.alt; r.loading = "lazy";
+    r.onerror = () => r.replaceWith(Object.assign(document.createElement("div"), {className:"ph", textContent:"PROTON e.MAS"}));
+    return r;
+  });
+  return i;
+}
+function evCard(c){
+  const el = document.createElement("article"); el.className = "deal";
+  el.innerHTML = `<div class="badges"><span class="badge">${c.badge}</span></div>
+    <div class="wordmark" style="margin-top:34px"><span class="p">PROTON</span>${c.name}</div>
+    <div class="cardpic ev"></div>
+    <div class="meta">${c.body} · ${c.seats} seats</div>
+    <div class="otr">From</div><div class="now"></div>
+    <div class="pills"><span class="pill">Est. <b class="mo"></b> / month*</span></div>
+    <p class="extra spec"></p>
+    <p class="extra" style="font-size:.7rem;color:#888;margin-top:6px">${c.priceNote}</p>
+    <div class="chips">${c.variants.map((v,i)=>`<button class="chip${i?"":" on"}" data-i="${i}">${v.t}</button>`).join("")}</div>
+    <div class="acts"><a class="wa-btn" target="_blank" rel="noopener" aria-label="WhatsApp about Proton ${c.name}">${WA_SVG}</a>
+    <button class="td-btn">Book a test drive <span>→</span></button></div>`;
+  const show = i => {
+    const v = c.variants[i];
+    el.querySelector(".cardpic").replaceChildren(evPic(v));
+    el.querySelector(".otr").textContent = v.t;
+    el.querySelector(".now").textContent = rm(v.price);
+    el.querySelector(".mo").textContent = rm(monthly(v.price),0);
+    el.querySelector(".spec").textContent = v.spec;
+    el.querySelector(".wa-btn").href = wa(`Hi ${AGENT.name}, may I know more about the Proton ${c.name} ${v.t} (${rm(v.price,0)})?`);
+  };
+  el.querySelectorAll(".chip").forEach(ch => ch.onclick = () => { el.querySelectorAll(".chip").forEach(x=>x.classList.remove("on")); ch.classList.add("on"); show(+ch.dataset.i); });
+  el.querySelector(".td-btn").onclick = () => { $("bModel").value = c.name; openModal("bookModal"); };
+  show(0);
+  return el;
+}
+
+/* ======================= AGENT COUNTER ======================= */
+if (HAPPY_CLIENTS > 0){
+  $("countBox").hidden = false;
+  new IntersectionObserver((es, o) => es.forEach(e => {
+    if (!e.isIntersecting) return; o.disconnect();
+    const t0 = performance.now(), step = now => { const k = Math.min(1,(now-t0)/1400); $("count").textContent = Math.round(HAPPY_CLIENTS*k); if (k<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), {threshold:.5}).observe($("countBox"));
+}
+
+/* ======================= BANKS / CUSTOMERS / NEWS ======================= */
+BANKS.forEach(([f,n]) => { const d = document.createElement("div"); d.className = "bank"; d.append(pic(f, n, "", n)); $("banks").append(d); });
+const mt = $("mTrack");
+for (let r = 0; r < 2; r++) for (let i = 1; i <= CUSTOMERS; i++)
+  mt.append(pic(`customer-${i}.jpg`, r ? "" : "Proton Negeri Sembilan customer delivery", "", `Customer photo ${i}<br>images/customer-${i}.jpg`));
+NEWS.forEach(([t, ex], i) => {
+  const a = document.createElement("article"); a.className = "post";
+  a.append(pic(`news-${i+1}.jpg`, t, "thumb", "Year-End<br>Drive Fiesta"));
+  a.insertAdjacentHTML("beforeend", `<h4>${t}</h4><p>${ex}</p><a target="_blank" rel="noopener" href="${wa(`Hi ${AGENT.name}, I'd like to know more about: ${t}`)}">Ask Akmar →</a>`);
+  $("newsGrid").append(a);
+});
+
+/* ======================= MODALS ======================= */
+function openModal(id){ $(id).classList.add("open"); document.body.style.overflow = "hidden"; }
+function closeModal(id){ $(id).classList.remove("open"); document.body.style.overflow = ""; }
+addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".modal.open").forEach(m => closeModal(m.id)); });
+
+/* calculator */
+const calcCars = [...CARS.filter(c=>!c.variants).map(c=>({name:fullName(c), price:c.now})), ...OTHER, ...CARS.filter(c=>c.variants).flatMap(c=>c.variants.map(v=>({name:`${c.name} ${v.t}`, price:v.price})))];
+calcCars.forEach(c => $("cModel").add(new Option(`Proton ${c.name} (${rm(c.price,0)})`, c.price)));
+$("cModel").add(new Option("Other / enter price", ""));
+function calc(){
+  const p = +$("cPrice").value || 0, d = +$("cDown").value, r = +$("cRate").value || 0, y = +$("cYears").value;
+  const loan = p*(1-d/100), int = loan*r/100*y;
+  $("cDownV").textContent = `${d}% · ${rm(p*d/100,0)}`;
+  $("cOut").textContent = rm(p ? (loan+int)/(y*12) : 0, 0);
+  $("cDp").textContent = rm(p*d/100,0); $("cLoan").textContent = rm(loan,0); $("cInt").textContent = rm(int,0);
+}
+$("cModel").onchange = () => { if ($("cModel").value) $("cPrice").value = $("cModel").value; calc(); };
+["cPrice","cDown","cRate","cYears"].forEach(id => $(id).oninput = calc);
+$("cPrice").value = $("cModel").value; calc();
+function sendCalc(){
+  const m = $("cModel").selectedOptions[0].text;
+  open(wa(`Hi ${AGENT.name}, I used the loan calculator.\nModel: ${m}\nPrice: RM ${$("cPrice").value}\nDown payment: ${$("cDown").value}%\nTenure: ${$("cYears").value} years\nEstimate: ${$("cOut").textContent}/month\nCan you check my eligibility?`), "_blank");
+}
+
+/* booking */
+[...CARS.map(fullName), ...OTHER.map(o=>o.name)].forEach(n => $("bModel").add(new Option("Proton " + n, n)));
+$("bDate").min = new Date().toISOString().slice(0,10);
+function bookTD(e){
+  e.preventDefault();
+  const v = id => $(id).value.trim();
+  open(wa(`Hi ${AGENT.name}, I'd like to book a test drive.\nName: ${v("bName")}\nPhone: ${v("bPhone")}\nModel: Proton ${v("bModel")}\nDate: ${v("bDate") || "Flexible"} (${v("bTime")})`), "_blank");
+  return false;
+}
+
+/* ======================= LINKS ======================= */
+render("All");
+document.querySelectorAll(".wa-holder").forEach(h => h.outerHTML = WA_SVG);
+document.querySelectorAll(".js-wa").forEach(a => { a.href = wa(a.dataset.msg); a.target = "_blank"; a.rel = "noopener"; });
+document.querySelectorAll("#menu a").forEach(a => a.addEventListener("click", () => $("menu").classList.remove("open")));
+</script>
+</body>
+</html>

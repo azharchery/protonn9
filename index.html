@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proton Negeri Sembilan | New Proton Cars, Promos &amp; Test Drive</title>
+<meta name="description" content="Proton Negeri Sembilan with Akmar Afiqah, Proton Sales Advisor. Year-End Drive Fiesta deals with savings up to RM13,000, test drives and loan estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Kanit:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/themes.css">
+<script>/* choose sample before the page paints: ?theme=asal|digital|onestop, else last choice */
+(function(){var t=new URLSearchParams(location.search).get("theme")||localStorage.getItem("pns-theme")||"asal";
+if(["asal","digital","onestop"].indexOf(t)<0)t="asal";document.documentElement.dataset.theme=t;})();</script>
+<style>
+/* ===== posters ===== */
+.posters{position:relative;background:#000;overflow:hidden}
+.p-track{display:flex;transition:transform .6s ease}
+.p-slide{flex:0 0 33.333%;border-right:1px solid rgba(255,255,255,.12)}
+.p-slide>img,.poster{width:100%;aspect-ratio:4/4.78;object-fit:cover}
+.poster{position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;text-align:center;padding:4.5% 5% 3.5%;
+  background:
+    radial-gradient(60% 30% at 50% 78%,rgba(255,120,40,.35),transparent 70%),
+    linear-gradient(180deg,#170c2c 0,#2a1440 34%,#3b1d33 58%,#2a1720 70%,#14101a 100%)}
+.poster::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(2px 2px at 8% 14%,#ff5a7a,transparent),radial-gradient(2px 2px at 14% 22%,#ffb35a,transparent),radial-gradient(1.5px 1.5px at 6% 30%,#fff,transparent),
+    radial-gradient(2px 2px at 90% 12%,#7bd3ff,transparent),radial-gradient(2px 2px at 84% 26%,#ffd36b,transparent),radial-gradient(1.5px 1.5px at 72% 8%,#fff,transparent),
+    radial-gradient(120px 60px at 10% 18%,rgba(255,60,90,.25),transparent 70%),radial-gradient(120px 60px at 88% 18%,rgba(90,180,255,.22),transparent 70%)}
+.poster::after{content:"";position:absolute;left:0;right:0;top:40%;height:20%;pointer-events:none;opacity:.55;
+  background:repeating-linear-gradient(90deg,transparent 0 7%,rgba(255,190,110,.35) 7% 7.4%,transparent 7.4% 11%,rgba(255,220,150,.25) 11% 11.3%);
+  -webkit-mask:linear-gradient(0deg,#000 0,transparent 100%);mask:linear-gradient(0deg,#000 0,transparent 100%)}
+.p-slide{container-type:inline-size}
+.poster .top{align-self:stretch;display:flex;justify-content:space-between;align-items:flex-start;position:relative;z-index:1}
+.poster .top .tg{font-size:2cqw;letter-spacing:.14em;text-align:left;line-height:1.3;color:#ddd}
+.poster .top .tg b{display:block;font-size:1.6em;font-style:italic;font-weight:800;color:#fff;letter-spacing:.04em}
+.poster .top img{height:7cqw;width:auto}
+.poster .ttl{position:relative;z-index:1;margin-top:3cqw;font-weight:800;line-height:.84;font-size:12.5cqw;letter-spacing:-.01em;text-shadow:0 6px 30px rgba(0,0,0,.4)}
+.poster .ttl small{display:block;font-size:.24em;letter-spacing:.06em;font-weight:600;margin:0 0 .35em -46%;line-height:1}
+.poster .car{position:relative;z-index:1;width:74%;margin-top:.5cqw}
+.poster .car img{width:100%;aspect-ratio:9/5;object-fit:contain;filter:drop-shadow(0 18px 14px rgba(0,0,0,.6))}
+.poster .line{position:relative;z-index:1;font-size:2.1cqw;margin-top:.5cqw}
+.poster .tot{position:relative;z-index:1;font-weight:700;font-size:11cqw;line-height:1.05;background:rgba(0,0,0,.28);padding:0 4cqw;border-radius:8px;margin-top:1cqw}
+.poster .tot small{font-size:.32em;vertical-align:-.3em;margin-right:.2em}
+.poster .tot sup{font-size:.3em;vertical-align:1.8em}
+.poster .parts{position:relative;z-index:1;display:flex;gap:2cqw;justify-content:center;margin-top:3cqw;width:100%}
+.poster .parts div{background:rgba(0,0,0,.35);border-radius:6px;padding:.8cqw 2.2cqw 1.2cqw;font-size:1.5cqw;color:#ddd}
+.poster .parts b{display:block;color:#fff;font-size:4.8cqw;font-weight:700;line-height:1}
+.poster .parts b small{font-size:.4em;margin-right:2px}
+.poster .from{position:relative;z-index:1;align-self:flex-end;font-size:1.5cqw;margin-top:1cqw;text-align:right}
+.poster .from b{font-size:2.4em;font-weight:700;margin-left:4px}
+.poster .ft{position:relative;z-index:1;margin-top:auto;align-self:stretch;display:flex;justify-content:space-between;align-items:center;font-size:1.6cqw;color:#ccc}
+.poster .ft b{color:#fff;font-size:1.3em}
+.p-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:none;border:0;color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7))}
+.p-arrow svg{width:14px;height:26px;stroke:currentColor;fill:none;stroke-width:2.4}
+.p-arrow.prev{left:14px}.p-arrow.next{right:14px}
+
+/* ===== promotion cards ===== */
+#cars{background:linear-gradient(180deg,#0a0a0b 0,#131314 55%,#2a2a2b 100%);color:#fff;padding:84px 0 80px}
+.d-head{display:flex;flex-direction:column;align-items:center;gap:22px;margin-bottom:40px}
+.d-head .line{font-size:1.05rem;color:#aaa;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 10px;text-align:center;padding:0 16px}
+.d-head .line b{color:#fff;font-weight:600}
+.d-head .dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px rgba(228,0,43,.22)}
+.tabs{display:flex;gap:4px;background:#1b1b1d;border:1px solid var(--line-d);border-radius:999px;padding:5px}
+.tab{background:none;border:0;color:#bbb;padding:8px 20px;border-radius:999px;font-size:1rem;font-weight:500}
+.tab span{opacity:.55;margin-left:4px}
+.tab.on{background:#f2f2ee;color:#000}
+.deals{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;width:min(1310px,92%);margin:0 auto}
+.deal{background:linear-gradient(180deg,#1b1b1c,#121213);border:1px solid #262628;border-radius:26px;padding:22px 22px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.deal .badges{position:absolute;top:18px;left:18px;display:flex;gap:8px;z-index:2}
+.badge{font-size:.78rem;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--red);color:#fff}
+.badge.new{background:#fff;color:#000}
+.deal .cp{width:100%;margin:40px 0 10px}
+.deal .cp img{width:100%;aspect-ratio:9/5;object-fit:contain;filter:drop-shadow(0 22px 18px rgba(0,0,0,.6))}
+.deal .cp .ph{aspect-ratio:9/5;background:none;color:#666;font-weight:700;letter-spacing:.1em}
+.deal .meta{font-size:1rem;color:#bbb;margin-top:6px}
+.deal .otr{font-size:.88rem;color:#888;margin-top:12px}
+.deal .otr s{color:#999}
+.deal .now{font-size:2rem;font-weight:600;line-height:1.2}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.pill{font-size:.86rem;padding:6px 12px;border-radius:999px;background:#262628;color:#ccc}
+.pill.r{background:#3a0f17;color:#ff6b84}
+.pill b{color:#fff}
+.deal .extra{font-size:.9rem;color:#bbb;margin-top:14px;max-width:310px;line-height:1.45}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.chip{background:#232325;border:1px solid #333336;color:#ccc;border-radius:999px;padding:8px 16px;font-size:.92rem}
+.chip.on{background:#f2f2ee;color:#000;border-color:#f2f2ee}
+.deal .acts{display:flex;gap:12px;width:100%;margin-top:auto;padding-top:24px;align-items:center}
+.wa-btn{flex:0 0 48px;height:48px;border-radius:50%;background:#262628;display:grid;place-items:center;color:#fff}
+.wa-btn:hover{background:#1fab53}
+.wa-btn svg{width:20px;height:20px;fill:currentColor}
+.td-btn{flex:1;height:48px;border-radius:999px;background:#f2f2ee;color:#000;font-weight:500;font-size:1.05rem;display:flex;align-items:center;justify-content:center;gap:10px;border:0}
+.td-btn:hover{background:#fff}
+.fine{text-align:center;font-size:.8rem;color:#999;max-width:830px;margin:56px auto 0;line-height:1.6}
+
+/* ===== e.MAS ===== */
+.ev-head{text-align:center;margin:90px auto 36px;width:min(760px,90%)}
+.ev-tag{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.14em;color:#4be08f;border:1px solid #2b5a40;background:#0f2a1c;padding:5px 14px;border-radius:999px}
+.ev-head h2{font-size:clamp(2.2rem,4vw,3.2rem);font-weight:800;font-style:italic;margin:14px 0 8px;letter-spacing:.02em}
+.ev-head p{color:#aaa;font-size:1rem}
+.deal .wm{margin-top:34px;font-weight:800;font-style:italic;font-size:1.7rem;letter-spacing:.03em;line-height:1}
+.deal .wm .p{font-size:.55em;font-style:normal;font-weight:600;letter-spacing:.16em;margin-right:8px;vertical-align:middle;color:#ccc}
+.deal .body{font-size:.8rem;color:#4be08f;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+.deal .evpic{width:100%;margin:14px 0 6px}
+.deal .evpic img{width:100%;aspect-ratio:16/8.5;object-fit:contain;filter:drop-shadow(0 22px 18px rgba(0,0,0,.6))}
+.deal .evpic .ph{aspect-ratio:16/8.5;background:none;color:#666;font-weight:700}
+.deal .spec{font-size:.86rem;color:#bbb;margin-top:12px;max-width:320px;line-height:1.45;min-height:2.9em}
+.swatches{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.sw{width:24px;height:24px;border-radius:50%;border:2px solid #3a3a3d;cursor:pointer;position:relative;padding:0;transition:transform .15s,box-shadow .15s}
+.sw:hover{transform:scale(1.12)}
+.sw.on{box-shadow:0 0 0 2px #121213,0 0 0 4px #f2f2ee}
+.deal .wmimg{margin-top:34px;height:34px;display:flex;justify-content:center;align-items:center}
+.deal .wmimg img{max-height:34px;max-width:80%;width:auto;filter:brightness(2.4)}
+.deal .wmimg .ph{background:none;aspect-ratio:auto}
+.deal .wmtxt{font-weight:800;font-style:italic;font-size:1.6rem}
+.deal .wmtxt .p{font-size:.55em;font-style:normal;letter-spacing:.16em;margin-right:8px;color:#ccc}
+.deal .cp{margin:14px 0 6px}
+.deal .evpic.photo img{object-fit:cover;border-radius:16px;filter:none}
+.sw:hover::after{content:attr(data-n);position:absolute;bottom:130%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#000;font-size:.72rem;padding:3px 8px;border-radius:6px}
+.colname{font-size:.78rem;color:#888;margin-top:6px}
+.plist{display:inline-block;margin-top:12px;font-size:.84rem;color:#ccc;text-decoration:underline;text-underline-offset:3px}
+.plist:hover{color:#fff}
+
+/* ===== agent ===== */
+#agent{padding:120px 0 100px}
+.agent{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;width:min(1220px,90%);margin:0 auto}
+.agent .photo{width:100%;max-width:460px;aspect-ratio:458/620;object-fit:cover;justify-self:end}
+.agent .role{font-weight:600;font-size:1.2rem}
+.agent h2{font-size:clamp(3rem,5.6vw,4.5rem);font-weight:600;color:var(--blue);text-transform:uppercase;line-height:1.1;margin:6px 0 16px}
+.agent p{font-size:1.12rem;margin-bottom:22px;color:#111;line-height:1.45}
+.agent .count{font-size:4.4rem;font-weight:600;color:var(--blue);line-height:1;margin-top:20px}
+.agent .count-l{font-weight:500;font-size:1.12rem;margin-top:10px}
+
+/* ===== merchandise ===== */
+#gift{padding:110px 0 80px}
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:center;width:min(1300px,90%);margin:0 auto}
+.gift .g-img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px}
+.gift h2{font-size:clamp(1.6rem,2.6vw,2.1rem);font-weight:600;text-transform:uppercase;line-height:1.45}
+.gift .lead{margin:4px 0 26px;font-size:1.08rem}
+.gift h4{font-weight:600;text-transform:uppercase;font-size:1.08rem;margin-bottom:16px}
+.gift ul{margin:0 0 40px 20px;font-size:1.05rem;display:grid;gap:12px}
+
+/* ===== contact ===== */
+#contact{padding:40px 0 80px}
+#contact h2{text-align:center;font-size:clamp(2rem,3.4vw,2.6rem);font-weight:700;text-transform:uppercase;margin-bottom:56px}
+.contact{display:grid;grid-template-columns:1fr 1.45fr;gap:40px;width:min(1120px,90%);margin:0 auto;align-items:start}
+.c-list{list-style:none;display:grid;gap:44px;padding-top:14px}
+.c-list li{display:flex;gap:22px;align-items:flex-start;font-size:1.08rem;font-weight:500}
+.c-list svg{width:28px;height:28px;flex:0 0 28px;fill:#111}
+.map{width:100%;height:380px;border:0}
+
+/* ===== news ===== */
+#news{padding:70px 0 140px}
+#news .wrap{width:min(1330px,92%)}
+#news h2{font-size:clamp(2rem,3.4vw,2.6rem);font-weight:700;text-transform:uppercase}
+#news .all{display:inline-block;font-weight:600;font-size:1.25rem;text-decoration:underline;text-underline-offset:5px;margin:10px 0 20px}
+.n-row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.n-row::-webkit-scrollbar{display:none}
+.post{flex:0 0 calc((100% - 60px)/3.75);scroll-snap-align:start}
+.post .thumb{width:100%;aspect-ratio:360/200;object-fit:cover}
+.post h4{font-size:1.15rem;font-weight:600;margin:18px 0 10px;line-height:1.3}
+.post p{font-size:.98rem;color:#555;line-height:1.45;display:-webkit-box;-webkit-line-clamp:4;line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+
+@media (max-width:1000px){
+  .p-slide{flex-basis:50%}
+  .deals{grid-template-columns:1fr 1fr}
+  .agent,.gift,.contact{grid-template-columns:1fr;gap:40px}
+  .agent .photo{justify-self:center}
+  .post{flex-basis:calc((100% - 20px)/2.2)}
+}
+@media (max-width:620px){
+  .p-slide{flex-basis:100%}
+  .deals{grid-template-columns:1fr}
+  .post{flex-basis:85%}
+  #agent{padding:70px 0}
+}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="top">
+
+<!-- PROMO POSTERS -->
+<section class="posters" aria-label="Year-End Drive Fiesta promotions">
+  <div class="p-track" id="pTrack"></div>
+  <button class="p-arrow prev" aria-label="Previous" onclick="pGo(-1)"><svg viewBox="0 0 14 26"><path d="M12 2 2 13l10 11"/></svg></button>
+  <button class="p-arrow next" aria-label="Next" onclick="pGo(1)"><svg viewBox="0 0 14 26"><path d="m2 2 10 11L2 24"/></svg></button>
+</section>
+
+<!-- SAMPLE 2 ONLY: DIGITAL SHOWROOM -->
+<section class="dx only-digital" aria-label="Digital showroom">
+  <span class="eyebrow">PROTON NEGERI SEMBILAN · DIGITAL SHOWROOM</span>
+  <h2>The showroom, <span>right on your phone</span></h2>
+  <p>Browse every model, compare variants and colours, check your monthly instalment and book a test drive without leaving home. Akmar takes it from there.</p>
+  <div class="dx-grid">
+    <a class="dx-card" href="#cars"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><h4>Browse &amp; compare</h4><p>Switch variants and colours on every model and see the price after rebate update instantly.</p><span class="go">Explore models →</span></a>
+    <a class="dx-card" data-wa="Hi Akmar, can I get a live video walkaround of a Proton car?" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3z"/></svg></span><h4>Live video walkaround</h4><p>Ask Akmar for a WhatsApp video call to see the car, interior and features in real time.</p><span class="go">Request on WhatsApp →</span></a>
+    <a class="dx-card" href="loan-calculator.html"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 15h.01M12 15h.01M15.5 15h.01"/></svg></span><h4>Instant loan estimate</h4><p>Pick a model and variant, slide the loan amount and tenure, and see your monthly figure.</p><span class="go">Open calculator →</span></a>
+    <a class="dx-card" href="#" onclick="Panel.enquiry('Booking or test drive');return false"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></svg></span><h4>Book online</h4><p>Choose your car and a time that suits you. Akmar confirms your test drive on WhatsApp.</p><span class="go">Book a test drive →</span></a>
+  </div>
+  <div class="dx-stats"><div><b id="dxModels"></b><span>Proton &amp; e.MAS models</span></div><div><b id="dxVariants"></b><span>variants to compare</span></div><div><b>24/7</b><span>browse anytime</span></div></div>
+</section>
+
+<!-- SAMPLE 3 ONLY: ONE-STOP CENTRE -->
+<section class="os only-onestop" aria-label="One-stop centre services">
+  <div class="os-head">
+    <div><div class="k">PROTON SENDAYAN 3S</div><h2>Everything under<br>one roof</h2></div>
+    <p>Sales, service and spare parts in one place at Bandar Sri Sendayan. Buy your Proton, trade in your old car, arrange your loan and come back for servicing at the same centre.</p>
+  </div>
+  <div class="os-grid">
+    <a class="os-item" href="#cars"><span class="n">01</span><div><h4>New car sales</h4><p>The full Proton and e.MAS range with the latest rebates and year-end bonuses.</p><span class="go">View models →</span></div></a>
+    <a class="os-item" data-wa="Hi Akmar, I'd like to book a service appointment at Proton Sendayan 3S." target="_blank" rel="noopener"><span class="n">02</span><div><h4>Service &amp; maintenance</h4><p>Scheduled servicing and repairs by Proton-trained technicians.</p><span class="go">Book a service →</span></div></a>
+    <a class="os-item" data-wa="Hi Akmar, I'm looking for a Proton spare part. Can you help?" target="_blank" rel="noopener"><span class="n">03</span><div><h4>Genuine spare parts</h4><p>Proton genuine parts and accessories for your car.</p><span class="go">Ask about a part →</span></div></a>
+    <a class="os-item" data-wa="Hi Akmar, I'd like a trade-in valuation for my current car." target="_blank" rel="noopener"><span class="n">04</span><div><h4>Trade-in</h4><p>Bring your current car and use its value towards your new Proton, plus trade-in rebates.</p><span class="go">Get a valuation →</span></div></a>
+    <a class="os-item" href="loan-calculator.html"><span class="n">05</span><div><h4>Car loan</h4><p>Akmar submits your documents to the panel banks for the best rate, usually within one working day.</p><span class="go">Estimate instalment →</span></div></a>
+    <a class="os-item" data-wa="Hi Akmar, can you help with insurance and road tax for my car?" target="_blank" rel="noopener"><span class="n">06</span><div><h4>Insurance &amp; road tax</h4><p>Ask Akmar about arranging insurance and road tax with your purchase.</p><span class="go">Ask Akmar →</span></div></a>
+  </div>
+  <div class="os-cta"><b>One visit. Sales, service and spare parts.</b><a href="#contact">Get directions</a></div>
+</section>
+
+<!-- PROMOTION CARDS -->
+<section id="cars">
+  <div class="d-head">
+    <div class="line"><span class="dot"></span><b>Year-End Drive Fiesta</b> · Total savings up to RM 13,000 · Ends 31 Dec 2026</div>
+    <div class="tabs" id="tabs"></div>
+  </div>
+  <div class="deals" id="deals"></div>
+  <div class="ev-head" id="emas">
+    <span class="ev-tag">⚡ ELECTRIC &amp; PLUG-IN HYBRID</span>
+    <h2>PROTON e.MAS</h2>
+    <p>Rebates up to RM 7,000 on Proton's electric range. Prices shown are after rebate, on-the-road without insurance.</p>
+  </div>
+  <div class="deals" id="evDeals"></div>
+  <p class="fine">Prices shown are on-the-road (OTR) prices without insurance for Peninsular Malaysia, based on proton.com. Rebates are valid until 31 Dec 2026. Trade-in rebates and bonuses are subject to eligibility; terms and conditions apply. *Monthly instalment is an estimate based on 10% down payment over 9 years at 3.0% flat interest. Final figures are subject to bank approval. e.MAS prices are on-the-road without insurance for Peninsular Malaysia, after the base rebate shown. Colour availability depends on variant.</p>
+</section>
+
+<!-- SALES ADVISOR -->
+<section id="agent">
+  <div class="agent">
+    <img class="photo" src="images/agent.jpg" alt="Akmar Afiqah, Proton Sales Advisor" onerror="this.outerHTML='<div class=\'photo ph\' style=\'justify-self:end;width:100%;max-width:460px;aspect-ratio:458/620\'>Agent photo<br>images/agent.jpg</div>'">
+    <div>
+      <p class="role">PROTON SALES ADVISOR:</p>
+      <h2>Akmar Afiqah</h2>
+      <p>Akmar Afiqah is a dedicated Proton Sales Advisor serving customers across Negeri Sembilan from the Proton Sendayan 3S showroom in Bandar Sri Sendayan, Seremban. Customers know her for friendly service, solid product knowledge and a customer-first approach, and she takes the time to understand each buyer's needs before recommending the Proton that fits their lifestyle and budget.</p>
+      <p>From the first consultation and test drive to loan approval, delivery and after-sales support, she keeps the whole process smooth, transparent and stress-free. Her honest advice and long-term care are why customers trust her when buying their next Proton.</p>
+      <div id="countBox" hidden>
+        <div class="count"><span id="count">0</span>+</div>
+        <div class="count-l">Happy Client</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <p class="kick">Proton Negeri Sembilan: New Proton Cars, Promotions and Test Drives</p>
+  <h2>Simple Process To Buy Your Dream Proton Vehicle</h2>
+  <p class="sub">Follow these 4 simple steps to own your new Proton with Proton Negeri Sembilan.</p>
+  <div class="steps">
+    <div class="step">
+      <svg viewBox="0 0 72 72"><path d="M22 12h18l8 8v14"/><path d="M40 12v8h8"/><path d="M27 22h8M27 27h14"/><path d="M12 30h20l4 5h24v24a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z"/><path d="M20 50h14"/></svg>
+      <h4>Submit Document</h4>
+      <p>Documents needed: IC and 3 months' payslips, or SSM and 3 months' bank statements if you own a business.</p>
+    </div>
+    <div class="chev"><svg viewBox="0 0 22 40"><path d="m2 2 18 18L2 38"/></svg></div>
+    <div class="step">
+      <svg viewBox="0 0 72 72"><path d="M20 8h26l8 8v40H20z"/><path d="M46 8v8h8"/><path d="M27 24h20M27 30h20M27 36h20M27 42h12"/><path d="M14 14v50h32"/><circle cx="48" cy="56" r="8"/><path d="m44.5 56 2.5 2.5 4.5-5"/></svg>
+      <h4>Wait For Approval</h4>
+      <p>Akmar submits your documents to the most suitable banks for the best interest rate. Usually takes 1 working day.</p>
+    </div>
+    <div class="chev"><svg viewBox="0 0 22 40"><path d="m2 2 18 18L2 38"/></svg></div>
+    <div class="step">
+      <svg viewBox="0 0 72 72"><rect x="16" y="8" width="26" height="52" rx="4"/><path d="M26 54h6"/><circle cx="50" cy="34" r="12"/><path d="M50 27v14M46.5 30.5c0-1.6 1.6-2.6 3.5-2.6s3.5 1 3.5 2.6-1.6 2.3-3.5 2.6-3.5 1-3.5 2.6 1.6 2.7 3.5 2.7 3.5-1 3.5-2.7"/><path d="M22 26h12l-3-3M34 34H22l3 3"/></svg>
+      <h4>Down Payment</h4>
+      <p>Zero down payment is available for eligible buyers, or pay any amount you like to reduce the monthly instalment.</p>
+    </div>
+    <div class="chev"><svg viewBox="0 0 22 40"><path d="m2 2 18 18L2 38"/></svg></div>
+    <div class="step">
+      <svg viewBox="0 0 72 72"><path d="M14 40l5-13a5 5 0 0 1 4.7-3.3h24.6A5 5 0 0 1 53 27l5 13"/><rect x="10" y="40" width="52" height="13" rx="3"/><path d="M16 53v6h8v-6M48 53v6h8v-6"/><circle cx="19" cy="46.5" r="2.5"/><circle cx="53" cy="46.5" r="2.5"/><path d="M30 46.5h12"/></svg>
+      <h4>Collect Your Proton</h4>
+      <p>Selected models are ready in stock. Collect your Proton at the showroom, or ask Akmar about delivery to you.</p>
+    </div>
+  </div>
+  <div class="banks"><div class="b-run" id="bRun"></div></div>
+</section>
+
+<!-- MERCHANDISE -->
+<section id="gift">
+  <div class="gift">
+    <img class="g-img" src="images/free-gift.jpg" alt="Free Proton gift set: tumbler, umbrella, sunshades, phone holder, keychain, dash mat, bag, air freshener, tissue box and pen">
+    <div>
+      <h2>Exclusive Proton Merchandise Ready For You At Proton Negeri Sembilan</h2>
+      <p class="lead">Enjoy free exclusive Proton merchandise when you purchase your Proton with Akmar.</p>
+      <h4>Free gift includes:</h4>
+      <ul>
+        <li>Tumbler</li><li>Umbrella</li><li>Sunshades</li><li>Phone Holder</li><li>Exclusive Keychain</li><li>Anti-Slip Dash Mat</li><li>Non-Woven Bag</li><li>Air Freshener</li><li>Tissue Box</li><li>Pen</li>
+      </ul>
+      <a href="#cars" class="btn-slant dark">Explore Car Model</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Details</h2>
+  <div class="contact">
+    <ul class="c-list" id="cList"></ul>
+    <iframe class="map" id="map" loading="lazy" title="Map to Proton Sendayan 3S"></iframe>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="wrap">
+    <h2>Catch Up Our Latest News</h2>
+    <a class="all" id="allNews" target="_blank" rel="noopener">VIEW ALL NEWS</a>
+    <div class="n-row" id="nRow"></div>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+/* ===== posters ===== */
+const pTrack = $("pTrack");
+POSTERS.forEach(p => {
+  const s = document.createElement("div"); s.className = "p-slide";
+  s.append(pic(p.file, "Proton Year-End Drive Fiesta", "", () => {
+    const d = document.createElement("div"); d.className = "poster";
+    d.innerHTML = `<div class="top"><div class="tg"><b>YEAR-END</b>DRIVE FIESTA 2026</div><img src="images/logo.png" alt=""></div>
+      <div class="ttl"><small>YEAR-END</small>DRIVE<br>FIESTA</div>
+      <div class="car"><img src="images/${p.card}" alt=""></div>
+      <div class="line">${p.line}</div>
+      <div class="tot"><small>RM</small>${p.total}<sup>*</sup></div>
+      <div class="parts">${p.parts.map(([l,v]) => `<div>${l} up to<b><small>RM</small>${v}*</b></div>`).join("")}</div>
+      ${p.from ? `<div class="from">Pricing starts from <b>RM ${p.from}*</b></div>` : ""}
+      <div class="ft"><b>proton.com</b><span>*Terms and conditions apply.</span><b>Proton Negeri Sembilan</b></div>`;
+    return d;
+  }));
+  pTrack.append(s);
+});
+const perP = () => innerWidth <= 620 ? 1 : innerWidth <= 1000 ? 2 : 3;
+let pi = 0, pTimer;
+function pGo(d){
+  const max = Math.max(0, POSTERS.length - perP());
+  pi = pi + d > max ? 0 : pi + d < 0 ? max : pi + d;
+  pTrack.style.transform = `translateX(-${pi * 100 / perP()}%)`;
+  clearInterval(pTimer); pTimer = setInterval(() => pGo(1), 5000);
+}
+addEventListener("resize", () => pGo(0)); pGo(0);
+
+/* ===== promotion cards ===== */
+const tabs = $("tabs"), grid = $("deals");
+["All","Sedan","SUV"].forEach((t, i) => {
+  const b = document.createElement("button"); b.className = "tab" + (i ? "" : " on");
+  b.innerHTML = `${t}<span>${t === "All" ? CARS.length : CARS.filter(c => c.type === t).length}</span>`;
+  b.onclick = () => { [...tabs.children].forEach(x => x.classList.remove("on")); b.classList.add("on"); render(t); };
+  tabs.append(b);
+});
+/* shared bits for both card types */
+const swatchHTML = cols => `<div class="swatches">${cols.map((c, i) => `<button class="sw${i ? "" : " on"}" style="background:${c[1]}" data-i="${i}" aria-label="${c[0]}" data-n="${c[0]}"></button>`).join("")}</div><div class="colname"></div>`;
+const chipHTML = vs => `<div class="chips">${vs.map((v, i) => `<button class="chip${i ? "" : " on"}" data-i="${i}">${v[0]}</button>`).join("")}</div>`;
+const pick = (el, sel, fn) => el.querySelectorAll(sel).forEach(b => b.onclick = () => { el.querySelectorAll(sel).forEach(x => x.classList.remove("on")); b.classList.add("on"); fn(+b.dataset.i); });
+
+function render(f){
+  grid.innerHTML = "";
+  CARS.filter(c => f === "All" || c.type === f).forEach(c => {
+    const el = document.createElement("article"); el.className = "deal";
+    el.innerHTML = `<div class="badges">${c.isNew ? '<span class="badge new">New</span>' : ""}<span class="badge">${c.save}</span></div>
+      <div class="wmimg"></div><div class="cp"></div>
+      <div class="meta">${c.type} · ${c.seats} seats</div>
+      <div class="otr"></div><div class="now"></div>
+      <div class="pills"><span class="pill r"></span><span class="pill">Est. <b class="mo"></b> / month*</span></div>
+      ${c.extra ? `<p class="extra">${c.extra}</p>` : ""}
+      ${swatchHTML(c.colours.map(([n, , hex]) => [n, hex]))}
+      ${chipHTML(c.variants)}
+      <div class="acts"><a class="wa-btn" target="_blank" rel="noopener" aria-label="WhatsApp about Proton ${c.name}">${WA_SVG}</a>
+      <button class="td-btn">Book a test drive <span>→</span></button></div>`;
+    el.querySelector(".wmimg").append(pic(c.wm, "Proton " + c.name, "", `<div class="wmtxt"><span class="p">PROTON</span>${c.name}</div>`));
+    let v = 0, k = 0;
+    const show = () => {
+      const [t, otr, now] = c.variants[v], [col, file] = c.colours[k];
+      el.querySelector(".cp").replaceChildren(pic(`colours/${file}.png`, `Proton ${c.name} in ${col}`, "", `<div class="ph">PROTON ${c.name.toUpperCase()}</div>`));
+      el.querySelector(".colname").textContent = `${col} · ${c.colours.length} colour${c.colours.length > 1 ? "s" : ""}`;
+      const price = now ?? otr;
+      el.querySelector(".otr").innerHTML = now != null ? `${t} · OTR <s>${rm(otr, 0)}</s>` : `${t} · OTR without insurance`;
+      el.querySelector(".now").textContent = rm(price, 0);
+      const r = el.querySelector(".pill.r");
+      r.textContent = now != null ? `${rm(otr - now, 0)} rebate` : "Ask Akmar for the latest rebate";
+      el.querySelector(".mo").textContent = rm(monthly(price), 0);
+      el.querySelector(".wa-btn").href = wa(`Hi ${AGENT.name}, I'm interested in the Proton ${c.name} ${t} in ${col} (${rm(price, 0)}). Can you share more details?`);
+    };
+    pick(el, ".chip", i => { v = i; show(); });
+    pick(el, ".sw", i => { k = i; show(); });
+    el.querySelector(".td-btn").onclick = () => Panel.enquiry("Booking or test drive", `${c.name} ${c.variants[v][0]}`);
+    show();
+    grid.append(el);
+  });
+}
+render("All");
+
+/* ===== e.MAS cards ===== */
+EMAS.forEach(e => {
+  const el = document.createElement("article"); el.className = "deal";
+  el.innerHTML = `<div class="badges"><span class="badge">Rebate ${e.rebate}</span></div>
+    <div class="wm"><span class="p">PROTON</span>${e.name}</div>
+    <div class="body">${e.body}</div>
+    <div class="evpic"></div>
+    <div class="otr"></div><div class="now"></div>
+    <div class="pills"><span class="pill r"></span><span class="pill">Est. <b class="mo"></b> / month*</span></div>
+    <p class="spec"></p>
+    ${swatchHTML(e.colours)}
+    ${chipHTML(e.variants)}
+    <a class="plist" href="${e.priceList}" target="_blank" rel="noopener">Download official price list (PDF)</a>
+    <div class="acts"><a class="wa-btn" target="_blank" rel="noopener" aria-label="WhatsApp about Proton ${e.name}">${WA_SVG}</a>
+    <button class="td-btn">Book a test drive <span>→</span></button></div>`;
+  let v = 0, k = -1;               // k = -1: show the variant's own picture until a colour is chosen
+  el.querySelector(".sw.on").classList.remove("on");
+  const show = () => {
+    const [t, now, img, url, otr, spec] = e.variants[v];
+    const box = el.querySelector(".evpic");
+    if (k < 0) box.replaceChildren(picRemote(img, url, `Proton ${e.name} ${t}`, `PROTON ${e.name.toUpperCase()}`));
+    else {
+      const [col, , src] = e.colours[k];
+      box.replaceChildren(picRemote("", src, `Proton ${e.name} in ${col}`, `PROTON ${e.name.toUpperCase()}`));
+      box.classList.toggle("photo", /\.jpe?g$/i.test(src));   // e.MAS 5 colour shots are photos, not cut-outs
+    }
+    if (k < 0) box.classList.remove("photo");
+    const col = k < 0 ? "" : e.colours[k][0];
+    el.querySelector(".colname").textContent = col ? `${col} · ${e.colours.length} colours` : `${e.colours.length} colours available · tap to view`;
+    el.querySelector(".otr").innerHTML = `${t} · OTR <s>${rm(otr, 0)}</s>`;
+    el.querySelector(".now").textContent = rm(now, 0);
+    el.querySelector(".pill.r").textContent = `${rm(otr - now, 0)} rebate`;
+    el.querySelector(".mo").textContent = rm(monthly(now), 0);
+    el.querySelector(".spec").textContent = spec;
+    el.querySelector(".wa-btn").href = wa(`Hi ${AGENT.name}, I'm interested in the Proton ${e.name} ${t}${col ? " in " + col : ""} (${rm(now, 0)} after rebate). Can you share more details?`);
+  };
+  pick(el, ".chip", i => { v = i; show(); });
+  pick(el, ".sw", i => { k = i; show(); });
+  el.querySelector(".td-btn").onclick = () => Panel.enquiry("Booking or test drive", `${e.name} ${e.variants[v][0]}`);
+  show();
+  $("evDeals").append(el);
+});
+
+/* ===== happy client counter ===== */
+if (HAPPY_CLIENTS > 0){
+  $("countBox").hidden = false;
+  new IntersectionObserver((es, o) => es.forEach(e => {
+    if (!e.isIntersecting) return; o.disconnect();
+    const t0 = performance.now(), step = now => { const k = Math.min(1, (now - t0) / 1500); $("count").textContent = Math.round(HAPPY_CLIENTS * k); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), {threshold:.5}).observe($("countBox"));
+}
+
+/* ===== banks, customers ===== */
+buildBanks();
+
+/* ===== contact ===== */
+$("cList").innerHTML = `
+  <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><a href="tel:+${AGENT.phone}">${AGENT.phoneLabel}</a></li>
+  <li><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><a href="mailto:${AGENT.email}">${AGENT.email}</a></li>
+  <li><svg viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/></svg><span>${AGENT.address}</span></li>
+  <li><svg viewBox="0 0 24 24" style="fill:none;stroke:#f2f2ee;stroke-width:1.6"><path d="M7 18.5c-2.3-.4-4-1.9-4.5-3.5 1.2.1 1.7-.6 1.7-1.6V10a7.8 7.8 0 0 1 15.6 0c0 4.4-3.5 8-7.8 8H9.5"/><circle cx="9.5" cy="9" r=".6" fill="#111"/><circle cx="14.5" cy="9" r=".6" fill="#111"/><path d="M9.5 12.5c1.4 1.4 3.6 1.4 5 0"/><circle cx="7.5" cy="20" r="1.5"/><circle cx="16" cy="20" r="1.5"/></svg><a href="${AGENT.waze}" target="_blank" rel="noopener">Navigate with Waze</a></li>`;
+$("map").src = AGENT.map;
+
+/* ===== news ===== */
+$("allNews").href = wa(`Hi ${AGENT.name}, may I know the latest Proton promotion?`);
+NEWS.forEach(([t, ex, img]) => {
+  const a = document.createElement("a"); a.className = "post"; a.target = "_blank"; a.rel = "noopener";
+  a.href = wa(`Hi ${AGENT.name}, I'd like to know more about: ${t}`);
+  a.append(pic(img, t, "thumb", "PROTON"));
+  a.insertAdjacentHTML("beforeend", `<h4>${t}</h4><p>${ex}</p>`);
+  $("nRow").append(a);
+});
+</script>
+<script src="js/i18n.js"></script>
+</body>
+</html>
