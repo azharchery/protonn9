@@ -155,21 +155,10 @@ function buildBanks(){
   });
 }
 
-/* ---------- sample switcher: original · digital showroom · one-stop centre ---------- */
+/* ---------- Digital Showroom design (only design) ---------- */
 (() => {
-  const THEMES = [["asal","Original"],["digital","Digital Showroom"],["onestop","One-Stop Centre"]];
-  const root = document.documentElement;
-  const bar = document.createElement("div");
-  bar.className = "theme-bar"; bar.setAttribute("role", "group"); bar.setAttribute("aria-label", "Website sample");
-  bar.innerHTML = `<span class="lbl">SAMPLE</span>` + THEMES.map(([k, n]) => `<button type="button" data-k="${k}">${n}</button>`).join("");
-  const set = k => {
-    root.dataset.theme = k;
-    try { localStorage.setItem("pns-theme", k); } catch (e) {}
-    bar.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.k === k));
-  };
-  bar.querySelectorAll("button").forEach(b => b.onclick = () => set(b.dataset.k));
-  document.body.append(bar);
-  set(root.dataset.theme || "asal");
+  document.documentElement.dataset.theme = "digital";
+  try { localStorage.removeItem("pns-theme"); } catch (e) {}
 
   /* WhatsApp links in the sample sections */
   document.querySelectorAll("[data-wa]").forEach(a => a.href = wa(a.dataset.wa));

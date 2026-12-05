@@ -10,9 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Kanit:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/themes.css">
-<script>/* choose sample before the page paints: ?theme=asal|digital|onestop, else last choice */
-(function(){var t=new URLSearchParams(location.search).get("theme")||localStorage.getItem("pns-theme")||"asal";
-if(["asal","digital","onestop"].indexOf(t)<0)t="asal";document.documentElement.dataset.theme=t;})();</script>
+<script>document.documentElement.dataset.theme="digital";</script>
 <style>
 /* ===== posters ===== */
 .posters{position:relative;background:#000;overflow:hidden}

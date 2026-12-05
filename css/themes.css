@@ -1,22 +1,10 @@
 /* =====================================================================
-   SAMPLE THEMES · switched with the "Sample" bar (bottom-left)
+   THEMES · site is locked to "digital" (Digital Showroom)
    html[data-theme="asal"]    original sample (style.css only)
    html[data-theme="digital"] Automotive Digital Showroom
    html[data-theme="onestop"] Automotive One-Stop Centre
    ===================================================================== */
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700;800&display=swap");
-
-/* ---------- sample switcher (all themes) ---------- */
-.theme-bar{position:fixed;left:18px;bottom:18px;z-index:95;display:flex;align-items:center;gap:4px;background:rgba(18,18,20,.92);border:1px solid #2e2e32;border-radius:999px;padding:5px;box-shadow:0 10px 30px rgba(0,0,0,.45);backdrop-filter:blur(10px);font-family:Inter,Kanit,sans-serif}
-.theme-bar .lbl{font-size:.68rem;letter-spacing:.14em;color:#8a8a90;padding:0 8px 0 10px;font-weight:700}
-.theme-bar button{border:0;background:none;color:#cfcfd4;font:600 .8rem Inter,Kanit,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap}
-.theme-bar button:hover{color:#fff}
-.theme-bar button.on{background:#f2f2ee;color:#000}
-@media (max-width:620px){
-  .theme-bar{left:8px;right:8px;bottom:8px;justify-content:center}
-  .theme-bar .lbl{display:none}
-  .theme-bar button{padding:8px 9px;font-size:.72rem}
-}
 
 /* extra sections only belong to their own sample */
 .only-digital,.only-onestop{display:none}
