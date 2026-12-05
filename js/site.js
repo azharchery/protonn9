@@ -166,3 +166,77 @@ function buildBanks(){
   if (m) m.textContent = CARS.length + EMAS.length;
   if (v) v.textContent = CARS.reduce((n, c) => n + c.variants.length, 0) + EMAS.reduce((n, e) => n + e.variants.length, 0);
 })();
+
+/* ---------- scroll motion: reveal on scroll, count-up, parallax, progress bar ---------- */
+(() => {
+  const root = document.documentElement;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still || !("IntersectionObserver" in window)) return;
+
+  /* what moves, and how: up · left · right · zoom; children of a group come in one after another */
+  const RULES = [
+    ["main h2, .eyebrow, .kick, .process .sub, .d-head, .ev-head, .fine", "up"],
+    [".dx-card, .dx-stats > div, .deal, .step, .c-list li, .n-row > *, .calc, .contact .map", "up"],
+    [".agent .photo, .gift .g-img", "left"],
+    [".agent > div, .gift > div", "right"],
+    [".banks, .hero .in", "zoom"]
+  ];
+  const STAGGER = ".dx-grid, .dx-stats, .deals, .steps, .c-list, .n-row";
+
+  root.classList.add("rv-on");
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    e.target.classList.add("rv-in");
+    setTimeout(() => e.target.style.removeProperty("--rv-d"), 1400);
+    countUp(e.target);
+  }), { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+
+  const tag = scope => RULES.forEach(([sel, how]) => scope.querySelectorAll(sel).forEach(el => {
+    if (el.dataset.rv || el.closest("header, footer, #site-footer, .panel, .p-slide")) return;
+    el.dataset.rv = how;
+    const g = el.parentElement && el.parentElement.matches(STAGGER) ? [...el.parentElement.children].indexOf(el) : 0;
+    if (g) el.style.setProperty("--rv-d", Math.min(g, 6) * 90 + "ms");
+    io.observe(el);
+  }));
+
+  /* numbers in the showroom stats count up when they appear */
+  const countUp = el => el.querySelectorAll(".dx-stats b").forEach(b => {
+    const n = parseInt(b.textContent, 10); if (!n || /\D/.test(b.textContent.trim())) return;
+    const t0 = performance.now(), run = t => { const k = Math.min(1, (t - t0) / 1200); b.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(run); };
+    requestAnimationFrame(run);
+  });
+
+  /* thin progress bar under the header */
+  const bar = Object.assign(document.createElement("div"), { className: "rv-progress" });
+  document.body.append(bar);
+
+  /* soft parallax on big pictures */
+  const par = () => [...document.querySelectorAll(".hero > img, .agent .photo.rv-in, .gift .g-img.rv-in")];
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(() => {
+      const h = root.scrollHeight - innerHeight;
+      bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
+      par().forEach(img => {
+        const r = img.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > innerHeight) return;
+        const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+        img.style.setProperty("--rv-py", (k * -28).toFixed(1) + "px");
+      });
+      ticking = false;
+    });
+  };
+  addEventListener("scroll", onScroll, { passive: true });
+  addEventListener("resize", onScroll);
+
+  const start = () => {
+    tag(document);
+    onScroll();
+    /* deal cards are rebuilt when a tab is clicked: animate the new ones too */
+    new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => n.nodeType === 1 && tag(n.parentElement || document))))
+      .observe(document.querySelector("main") || document.body, { childList: true, subtree: true });
+  };
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", start) : start();
+})();
