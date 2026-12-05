@@ -20,8 +20,6 @@ const MS = {
   "Hello!": "Helo!",
   "How can I help": "Boleh saya bantu",
   "you today?": "anda hari ini?",
-  "SAMPLE": "SAMPEL",
-  "Original": "Asal",
 
   /* posters */
   "Get Malaysia's Sporty Sedan with total savings up to": "Miliki Sedan Sporty Malaysia dengan jimat keseluruhan sehingga",
@@ -154,7 +152,7 @@ const MS = {
     "Saya bersetuju untuk dihubungi berkenaan pertanyaan saya dan data peribadi saya diproses untuk tujuan ini.",
   "Send via WhatsApp": "Hantar melalui WhatsApp",
 
-  /* digital showroom sample */
+  /* digital showroom */
   "PROTON NEGERI SEMBILAN · DIGITAL SHOWROOM": "PROTON NEGERI SEMBILAN · BILIK PAMERAN DIGITAL",
   "Digital Showroom": "Bilik Pameran Digital",
   "The showroom,": "Bilik pameran,",
@@ -176,32 +174,6 @@ const MS = {
   "Proton & e.MAS models": "model Proton & e.MAS",
   "variants to compare": "varian untuk dibanding",
   "browse anytime": "layari bila-bila masa",
-
-  /* one-stop sample */
-  "One-Stop Centre": "Pusat Sehenti",
-  "Everything under": "Semuanya di bawah",
-  "one roof": "satu bumbung",
-  "Sales, service and spare parts in one place at Bandar Sri Sendayan. Buy your Proton, trade in your old car, arrange your loan and come back for servicing at the same centre.":
-    "Jualan, servis dan alat ganti di satu tempat di Bandar Sri Sendayan. Beli Proton anda, trade-in kereta lama, uruskan pinjaman dan kembali untuk servis di pusat yang sama.",
-  "New car sales": "Jualan kereta baharu",
-  "The full Proton and e.MAS range with the latest rebates and year-end bonuses.": "Rangkaian penuh Proton dan e.MAS dengan rebat terkini dan bonus hujung tahun.",
-  "View models →": "Lihat model →",
-  "Service & maintenance": "Servis & penyelenggaraan",
-  "Scheduled servicing and repairs by Proton-trained technicians.": "Servis berkala dan pembaikan oleh juruteknik terlatih Proton.",
-  "Book a service →": "Tempah servis →",
-  "Genuine spare parts": "Alat ganti tulen",
-  "Proton genuine parts and accessories for your car.": "Alat ganti dan aksesori tulen Proton untuk kereta anda.",
-  "Ask about a part →": "Tanya tentang alat ganti →",
-  "Bring your current car and use its value towards your new Proton, plus trade-in rebates.": "Bawa kereta semasa anda dan gunakan nilainya untuk Proton baharu, berserta rebat trade-in.",
-  "Get a valuation →": "Dapatkan penilaian →",
-  "Car loan": "Pinjaman kereta",
-  "Akmar submits your documents to the panel banks for the best rate, usually within one working day.": "Akmar menghantar dokumen anda kepada bank panel untuk kadar terbaik, biasanya dalam satu hari bekerja.",
-  "Estimate instalment →": "Anggar ansuran →",
-  "Insurance & road tax": "Insurans & cukai jalan",
-  "Ask Akmar about arranging insurance and road tax with your purchase.": "Tanya Akmar tentang urusan insurans dan cukai jalan bersama pembelian anda.",
-  "Ask Akmar →": "Tanya Akmar →",
-  "One visit. Sales, service and spare parts.": "Satu lawatan. Jualan, servis dan alat ganti.",
-  "Get directions": "Dapatkan arah",
 
   /* loan calculator page */
   "Proton Car Loan Calculator – Calculate Your Monthly Installment": "Kalkulator Pinjaman Kereta Proton – Kira Ansuran Bulanan Anda",
@@ -243,7 +215,6 @@ const MS = {
   "Next": "Seterusnya",
   "Back to top": "Kembali ke atas",
   "Close": "Tutup",
-  "Website sample": "Sampel laman web",
   "Language": "Bahasa",
 };
 
