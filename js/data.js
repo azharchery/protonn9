@@ -4,11 +4,14 @@
 const AGENT = {
   name: "Akmar",
   fullName: "Akmar Afiqah",
-  phone: "60196885030",            // WhatsApp number, no + or spaces
-  phoneLabel: "+6019-688 5030",
+  phone: "60132220788",            // phone + WhatsApp number, no + or spaces
+  phoneLabel: "013-222 0788",
   email: "akmar@protonsendayan.com.my",
-  address: "Proton Sendayan 3S<br>No. 1 &amp; 2, Jalan Techvalley 1/1,<br>Bandar Sri Sendayan, 71950 Seremban,<br>Negeri Sembilan.",
-  waze: "https://waze.com/ul?ll=2.673645,101.8390774&navigate=yes",
+  showroom: "Proton Sendayan 3S",
+  address: "No. 1 &amp; 2, Jalan Techvalley 1/1,<br>Kawasan Perindustrian Sendayan Techvalley,<br>Bandar Sri Sendayan, 71950 Seremban,<br>Negeri Sembilan",
+  hours: "Mon–Sat: 8:30am – 6:00pm<br>Sun &amp; public holidays: 10:00am – 4:00pm",
+  maps: "https://maps.app.goo.gl/9USPyN3E3hkSzj3h8",
+  waze: "https://waze.com/ul/hw22rjqszj",
   map: "https://maps.google.com/maps?q=2.673645,101.8390774+(Proton+Sendayan+3S)&z=17&output=embed",
 };
 const HAPPY_CLIENTS = 0;   // e.g. 100 shows "100+ Happy Client"; 0 hides it
