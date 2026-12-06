@@ -51,7 +51,7 @@ html[data-theme="digital"] .wa-btn{background:rgba(255,255,255,.07);border:1px s
 html[data-theme="digital"] .ev-tag{color:#7fe0ff;background:rgba(0,194,255,.1);border-color:rgba(0,194,255,.35)}
 html[data-theme="digital"] .deal .body{color:#7fe0ff}
 
-/* agent, process, gift, contact, news */
+/* agent, process, contact, news */
 html[data-theme="digital"] .agent h2,html[data-theme="digital"] .agent .count{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 html[data-theme="digital"] .agent .photo{border-radius:28px;border:1px solid rgba(0,194,255,.3);box-shadow:0 0 60px rgba(0,194,255,.15)}
 html[data-theme="digital"] .process{background:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(106,92,255,.14),transparent 70%),#070a12}
@@ -59,9 +59,6 @@ html[data-theme="digital"] .step{background:rgba(255,255,255,.04);border:1px sol
 html[data-theme="digital"] .step svg{stroke:var(--acc)}
 html[data-theme="digital"] .chev svg{stroke:var(--acc)}
 html[data-theme="digital"] .bank{border-radius:16px}
-html[data-theme="digital"] .gift .g-img{border-radius:28px;box-shadow:0 0 60px rgba(0,194,255,.14)}
-html[data-theme="digital"] .gift ul{list-style:none;margin-left:0}
-html[data-theme="digital"] .gift li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 8px var(--acc);margin-right:12px;vertical-align:middle}
 html[data-theme="digital"] .c-list svg{fill:var(--acc)}
 html[data-theme="digital"] .map{border-radius:24px;border:1px solid rgba(0,194,255,.3)}
 html[data-theme="digital"] .post{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;padding-bottom:18px}

@@ -80,22 +80,6 @@ const MS = {
   "Selected models are ready in stock. Collect your Proton at the showroom, or ask Akmar about delivery to you.":
     "Model terpilih sedia ada dalam stok. Ambil Proton anda di bilik pameran, atau tanya Akmar tentang penghantaran kepada anda.",
 
-  /* gift */
-  "Exclusive Proton Merchandise Ready For You": "Barangan Eksklusif Proton Menanti Anda",
-  "Enjoy free exclusive Proton merchandise when you purchase your Proton with Akmar.": "Nikmati barangan eksklusif Proton secara percuma apabila anda membeli Proton bersama Akmar.",
-  "Free gift includes:": "Hadiah percuma termasuk:",
-  "Tumbler": "Tumbler",
-  "Umbrella": "Payung",
-  "Sunshades": "Pelindung Matahari",
-  "Phone Holder": "Pemegang Telefon",
-  "Exclusive Keychain": "Rantai Kunci Eksklusif",
-  "Anti-Slip Dash Mat": "Tikar Dashboard Anti-Gelincir",
-  "Non-Woven Bag": "Beg Non-Woven",
-  "Air Freshener": "Pewangi Kereta",
-  "Tissue Box": "Kotak Tisu",
-  "Pen": "Pen",
-  "Explore Car Model": "Lihat Model Kereta",
-
   /* contact, news */
   "Contact Details": "Maklumat Hubungan",
   "Navigate with Waze": "Navigasi dengan Waze",

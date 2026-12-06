@@ -204,8 +204,8 @@ document.addEventListener("click", e => {
   const RULES = [
     ["main h2, .eyebrow, .kick, .process .sub, .d-head, .ev-head, .fine", "up"],
     [".dx-card, .dx-stats > div, .deal, .step, .c-list li, .n-row > *, .calc, .contact .map", "up"],
-    [".agent .photo, .gift .g-img", "left"],
-    [".agent > div, .gift > div", "right"],
+    [".agent .photo", "left"],
+    [".agent > div", "right"],
     [".banks, .hero .in", "zoom"]
   ];
   const STAGGER = ".dx-grid, .dx-stats, .deals, .steps, .c-list, .n-row";
@@ -239,7 +239,7 @@ document.addEventListener("click", e => {
   document.body.append(bar);
 
   /* soft parallax on big pictures */
-  const par = () => [...document.querySelectorAll(".hero > img, .agent .photo.rv-in, .gift .g-img.rv-in")];
+  const par = () => [...document.querySelectorAll(".hero > img, .agent .photo.rv-in")];
   let ticking = false;
   const onScroll = () => {
     if (ticking) return; ticking = true;

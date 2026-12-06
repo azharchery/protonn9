@@ -220,10 +220,10 @@ html[data-theme="onestop"] .lang-bar button.on{background:#e4002b;color:#fff}
 .rv-on [data-rv="up"]{transform:translateY(42px)}
 .rv-on [data-rv="left"]{transform:translateX(-60px)}
 .rv-on [data-rv="right"]{transform:translateX(60px)}
-#agent,#gift{overflow-x:clip}
+#agent{overflow-x:clip}
 .rv-on [data-rv="zoom"]{transform:scale(.94)}
 .rv-on [data-rv].rv-in{opacity:1;transform:none}
-.rv-on .agent .photo.rv-in,.rv-on .gift .g-img.rv-in{transform:translateY(var(--rv-py,0));transition:opacity .8s,transform .25s linear}
+.rv-on .agent .photo.rv-in{transform:translateY(var(--rv-py,0));transition:opacity .8s,transform .25s linear}
 .hero > img{transform:translateY(var(--rv-py,0)) scale(1.08)}
 .rv-progress{position:fixed;left:0;top:0;height:3px;width:100%;z-index:200;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--acc,#e4002b),var(--acc2,var(--acc,#e4002b)));pointer-events:none}
 .dx-card,.deal,.step{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
