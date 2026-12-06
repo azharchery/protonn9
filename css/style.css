@@ -58,7 +58,9 @@ footer a:hover{color:var(--blue)}
 .bubble .face{width:96px;height:96px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 40%,#ffd1e3,#ff7aa8);border:3px solid #fff;box-shadow:0 8px 22px rgba(0,0,0,.25);display:grid;place-items:center;animation:wave 3s ease-in-out infinite}
 .bubble .face img{width:100%;height:100%;object-fit:cover}
 .bubble .face .ini{font-weight:700;font-size:2rem;color:#fff}
-.bubble .hello{position:absolute;top:-4px;right:-18px;background:#fff;border-radius:12px 12px 12px 2px;padding:4px 8px;font-size:.62rem;line-height:1.15;text-align:left;box-shadow:0 4px 12px rgba(0,0,0,.15);color:#333}
+/* greeting sits to the LEFT of the photo, shows ~5s after load, then hides */
+.bubble .hello{position:absolute;top:50%;right:calc(100% + 10px);transform:translateY(-50%);white-space:nowrap;pointer-events:none;animation:hello-out .4s 5s forwards;background:#fff;border-radius:12px 12px 2px 12px;padding:4px 8px;font-size:.62rem;line-height:1.15;text-align:left;box-shadow:0 4px 12px rgba(0,0,0,.15);color:#333}
+@keyframes hello-out{to{opacity:0;visibility:hidden}}
 .bubble .hello b{color:var(--red);font-size:.8rem;display:block}
 @keyframes wave{0%,100%{transform:rotate(0)}10%{transform:rotate(-6deg)}20%{transform:rotate(6deg)}30%{transform:rotate(0)}}
 
@@ -168,9 +170,15 @@ footer a:hover{color:var(--blue)}
   body{font-size:15.5px}
   .steps,.f-grid{grid-template-columns:1fr}
   .c-track>*{flex-basis:100%}
-  .bubble{right:14px;bottom:20px;transform:scale(.85)}
-  .float-wa{right:22px;bottom:140px}
-  .to-top{right:27px;bottom:206px}
+  /* smaller floating buttons on phones */
+  .bubble{right:14px;bottom:16px;width:68px;height:68px}
+  .bubble .face{width:64px;height:64px;border-width:2px}
+  .float-wa{right:18px;bottom:96px;width:50px;height:50px}
+  .float-wa svg{width:26px;height:26px}
+  .to-top{right:21px;bottom:158px;width:44px;height:44px}
+  /* room at the bottom so the last content isn't hidden behind the buttons */
+  footer{padding-bottom:110px}
+  footer .copy{padding:0 72px}
 }
 @media (prefers-reduced-motion:reduce){.b-run,.bubble .face{animation:none}.c-track{transition:none}}
 
