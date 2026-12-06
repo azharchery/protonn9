@@ -60,6 +60,13 @@ footer a:hover{color:var(--blue)}
 .bubble .face .ini{font-weight:700;font-size:2rem;color:#fff}
 /* greeting sits to the LEFT of the photo, shows ~5s after load, then hides */
 .bubble .hello{position:absolute;top:50%;right:calc(100% + 10px);transform:translateY(-50%);white-space:nowrap;pointer-events:none;animation:hello-out .4s 5s forwards;background:#fff;border-radius:12px 12px 2px 12px;padding:4px 8px;font-size:.62rem;line-height:1.15;text-align:left;box-shadow:0 4px 12px rgba(0,0,0,.15);color:#333}
+/* desktop: WhatsApp and back-to-top sit in a row left of the photo, low enough to clear the promo posters;
+   the greeting moves up to the photo's top edge so it doesn't sit over them */
+@media (min-width:621px){
+  .float-wa{right:146px;bottom:44px}
+  .to-top{right:214px;bottom:49px}
+  .bubble .hello{top:-14px;transform:none}
+}
 @keyframes hello-out{to{opacity:0;visibility:hidden}}
 .bubble .hello b{color:var(--red);font-size:.8rem;display:block}
 @keyframes wave{0%,100%{transform:rotate(0)}10%{transform:rotate(-6deg)}20%{transform:rotate(6deg)}30%{transform:rotate(0)}}
