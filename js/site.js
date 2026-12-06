@@ -56,7 +56,7 @@ $("site-footer").outerHTML = `
   <div class="f-grid">
     <div>
       <a href="${HOME || "#top"}" class="logo">${LOGO}</a>
-      <p>${AGENT.fullName} is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers in Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin and Bahau, as well as Melaka, Sepang, Putrajaya and Bangi.</p>
+      <p>${AGENT.fullName} is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers across Negeri Sembilan (Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin, Bahau, Gemas and Jempol) and nearby Sepang, Bangi, Semenyih, Kajang, Putrajaya, Alor Gajah, Melaka Tengah, Bentong, Temerloh and Segamat.</p>
     </div>
     <div class="f-show">
       <h2>Showroom</h2>

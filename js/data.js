@@ -4,8 +4,8 @@
 const AGENT = {
   name: "Akmar",
   fullName: "Akmar Afiqah",
-  phone: "60132220788",            // phone + WhatsApp number, no + or spaces
-  phoneLabel: "013-222 0788",
+  phone: "60196885030",            // phone + WhatsApp number, no + or spaces
+  phoneLabel: "019-688 5030",
   email: "akmar@protonsendayan.com.my",
   showroom: "Proton Sendayan 3S",
   address: "No. 1 &amp; 2, Jalan Techvalley 1/1,<br>Kawasan Perindustrian Sendayan Techvalley,<br>Bandar Sri Sendayan, 71950 Seremban,<br>Negeri Sembilan",

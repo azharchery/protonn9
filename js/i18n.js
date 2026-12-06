@@ -15,8 +15,8 @@ const MS = {
   "Quick Links": "Pautan Pantas",
   "Sales Advisor": "Penasihat Jualan",
   "All Right Reserved @ 2026 Proton Negeri Sembilan.": "Hak Cipta Terpelihara @ 2026 Proton Negeri Sembilan.",
-  "Akmar Afiqah is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers in Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin and Bahau, as well as Melaka, Sepang, Putrajaya and Bangi.":
-    "Akmar Afiqah ialah Penasihat Jualan di Proton Sendayan 3S, di bawah LHM Group, yang pakar dalam kenderaan PROTON dan PROTON e.MAS, melayani pembeli di Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin dan Bahau, serta Melaka, Sepang, Putrajaya dan Bangi.",
+  "Akmar Afiqah is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers across Negeri Sembilan (Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin, Bahau, Gemas and Jempol) and nearby Sepang, Bangi, Semenyih, Kajang, Putrajaya, Alor Gajah, Melaka Tengah, Bentong, Temerloh and Segamat.":
+    "Akmar Afiqah ialah Penasihat Jualan di Proton Sendayan 3S, di bawah LHM Group, yang pakar dalam kenderaan PROTON dan PROTON e.MAS, melayani pembeli di seluruh Negeri Sembilan (Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin, Bahau, Gemas dan Jempol) serta kawasan berhampiran seperti Sepang, Bangi, Semenyih, Kajang, Putrajaya, Alor Gajah, Melaka Tengah, Bentong, Temerloh dan Segamat.",
   "Hello!": "Helo!",
   "How can I help": "Boleh saya bantu",
   "you today?": "anda hari ini?",
@@ -56,8 +56,8 @@ const MS = {
   "PROTON SALES ADVISOR:": "PENASIHAT JUALAN PROTON:",
   "Agent photo": "Foto penasihat",
   "Happy Client": "Pelanggan Gembira",
-  "Akmar Afiqah is a dedicated Proton Sales Advisor at the Proton Sendayan 3S showroom in Bandar Sri Sendayan, Seremban, looking after buyers from Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin and Bahau, as well as Melaka, Sepang, Putrajaya and Bangi. Customers know her for friendly service, solid product knowledge and a customer-first approach, and she takes the time to understand each buyer's needs before recommending the Proton that fits their lifestyle and budget.":
-    "Akmar Afiqah ialah Penasihat Jualan Proton yang komited di bilik pameran Proton Sendayan 3S, Bandar Sri Sendayan, Seremban, melayani pembeli dari Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin dan Bahau, serta Melaka, Sepang, Putrajaya dan Bangi. Pelanggan mengenalinya kerana layanan mesra, pengetahuan produk yang mantap dan sikap mengutamakan pelanggan. Beliau meluangkan masa memahami keperluan setiap pembeli sebelum mencadangkan Proton yang sesuai dengan gaya hidup dan bajet mereka.",
+  "Akmar Afiqah is a dedicated Proton Sales Advisor at the Proton Sendayan 3S showroom in Bandar Sri Sendayan, Seremban, looking after buyers all over Negeri Sembilan, from Seremban and Senawang to Nilai, Port Dickson and Bahau, as well as customers from neighbouring Selangor, Putrajaya, Melaka, Pahang and Johor. Customers know her for friendly service, solid product knowledge and a customer-first approach, and she takes the time to understand each buyer's needs before recommending the Proton that fits their lifestyle and budget.":
+    "Akmar Afiqah ialah Penasihat Jualan Proton yang komited di bilik pameran Proton Sendayan 3S, Bandar Sri Sendayan, Seremban, melayani pembeli di seluruh Negeri Sembilan, dari Seremban dan Senawang hingga Nilai, Port Dickson dan Bahau, serta pelanggan dari negeri jiran Selangor, Putrajaya, Melaka, Pahang dan Johor. Pelanggan mengenalinya kerana layanan mesra, pengetahuan produk yang mantap dan sikap mengutamakan pelanggan. Beliau meluangkan masa memahami keperluan setiap pembeli sebelum mencadangkan Proton yang sesuai dengan gaya hidup dan bajet mereka.",
   "From the first consultation and test drive to loan approval, delivery and after-sales support, she keeps the whole process smooth, transparent and stress-free. Her honest advice and long-term care are why customers trust her when buying their next Proton.":
     "Dari perbincangan pertama dan pandu uji hingga kelulusan pinjaman, penyerahan kereta dan sokongan selepas jualan, beliau memastikan seluruh proses lancar, telus dan bebas tekanan. Nasihat yang jujur dan penjagaan jangka panjang menjadi sebab pelanggan mempercayainya apabila membeli Proton seterusnya.",
 
@@ -104,7 +104,7 @@ const MS = {
   "Mon–Sat: 8:30am – 6:00pm": "Isnin–Sabtu: 8:30 pagi – 6:00 petang",
   "Sun & public holidays: 10:00am – 4:00pm": "Ahad & cuti umum: 10:00 pagi – 4:00 petang",
   "Open in Google Maps": "Buka di Google Maps",
-  "WhatsApp 013-222 0788": "WhatsApp 013-222 0788",
+  "WhatsApp 019-688 5030": "WhatsApp 019-688 5030",
   "Catch Up Our Latest News": "Ikuti Berita Terkini Kami",
   "VIEW ALL NEWS": "LIHAT SEMUA BERITA",
   "Proton December Promo 2026: Save Up to RM13,000 in Negeri Sembilan": "Promosi Proton Disember 2026: Jimat Sehingga RM13,000 di Negeri Sembilan",
