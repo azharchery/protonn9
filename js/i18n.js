@@ -15,8 +15,8 @@ const MS = {
   "Quick Links": "Pautan Pantas",
   "Sales Advisor": "Penasihat Jualan",
   "All Right Reserved @ 2026 Proton Negeri Sembilan.": "Hak Cipta Terpelihara @ 2026 Proton Negeri Sembilan.",
-  "Akmar Afiqah is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving customers across Negeri Sembilan and throughout Malaysia from Bandar Sri Sendayan, Seremban.":
-    "Akmar Afiqah ialah Penasihat Jualan di Proton Sendayan 3S, di bawah LHM Group, yang pakar dalam kenderaan PROTON dan PROTON e.MAS, melayani pelanggan di seluruh Negeri Sembilan dan seluruh Malaysia dari Bandar Sri Sendayan, Seremban.",
+  "Akmar Afiqah is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers in Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin and Bahau, as well as Melaka, Sepang, Putrajaya and Bangi.":
+    "Akmar Afiqah ialah Penasihat Jualan di Proton Sendayan 3S, di bawah LHM Group, yang pakar dalam kenderaan PROTON dan PROTON e.MAS, melayani pembeli di Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin dan Bahau, serta Melaka, Sepang, Putrajaya dan Bangi.",
   "Hello!": "Helo!",
   "How can I help": "Boleh saya bantu",
   "you today?": "anda hari ini?",
@@ -56,16 +56,16 @@ const MS = {
   "PROTON SALES ADVISOR:": "PENASIHAT JUALAN PROTON:",
   "Agent photo": "Foto penasihat",
   "Happy Client": "Pelanggan Gembira",
-  "Akmar Afiqah is a dedicated Proton Sales Advisor serving customers across Negeri Sembilan from the Proton Sendayan 3S showroom in Bandar Sri Sendayan, Seremban. Customers know her for friendly service, solid product knowledge and a customer-first approach, and she takes the time to understand each buyer's needs before recommending the Proton that fits their lifestyle and budget.":
-    "Akmar Afiqah ialah Penasihat Jualan Proton yang komited, melayani pelanggan di seluruh Negeri Sembilan dari bilik pameran Proton Sendayan 3S di Bandar Sri Sendayan, Seremban. Pelanggan mengenalinya kerana layanan mesra, pengetahuan produk yang mantap dan sikap mengutamakan pelanggan. Beliau meluangkan masa memahami keperluan setiap pembeli sebelum mencadangkan Proton yang sesuai dengan gaya hidup dan bajet mereka.",
+  "Akmar Afiqah is a dedicated Proton Sales Advisor at the Proton Sendayan 3S showroom in Bandar Sri Sendayan, Seremban, looking after buyers from Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin and Bahau, as well as Melaka, Sepang, Putrajaya and Bangi. Customers know her for friendly service, solid product knowledge and a customer-first approach, and she takes the time to understand each buyer's needs before recommending the Proton that fits their lifestyle and budget.":
+    "Akmar Afiqah ialah Penasihat Jualan Proton yang komited di bilik pameran Proton Sendayan 3S, Bandar Sri Sendayan, Seremban, melayani pembeli dari Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin dan Bahau, serta Melaka, Sepang, Putrajaya dan Bangi. Pelanggan mengenalinya kerana layanan mesra, pengetahuan produk yang mantap dan sikap mengutamakan pelanggan. Beliau meluangkan masa memahami keperluan setiap pembeli sebelum mencadangkan Proton yang sesuai dengan gaya hidup dan bajet mereka.",
   "From the first consultation and test drive to loan approval, delivery and after-sales support, she keeps the whole process smooth, transparent and stress-free. Her honest advice and long-term care are why customers trust her when buying their next Proton.":
     "Dari perbincangan pertama dan pandu uji hingga kelulusan pinjaman, penyerahan kereta dan sokongan selepas jualan, beliau memastikan seluruh proses lancar, telus dan bebas tekanan. Nasihat yang jujur dan penjagaan jangka panjang menjadi sebab pelanggan mempercayainya apabila membeli Proton seterusnya.",
 
   /* process */
-  "Proton Negeri Sembilan: New Proton Cars, Promotions and Test Drives": "Proton Negeri Sembilan: Kereta Proton Baharu, Promosi dan Pandu Uji",
-  "Proton Negeri Sembilan – Best Deals & Promotions": "Proton Negeri Sembilan – Tawaran & Promosi Terbaik",
+  "New Proton cars, promotions and test drives in Seremban": "Kereta Proton baharu, promosi dan pandu uji di Seremban",
+  "Best Proton deals and promotions in Seremban": "Tawaran dan promosi Proton terbaik di Seremban",
   "Simple Process To Buy Your Dream Proton Vehicle": "Proses Mudah Untuk Memiliki Proton Idaman Anda",
-  "Follow these 4 simple steps to own your new Proton with Proton Negeri Sembilan.": "Ikuti 4 langkah mudah ini untuk memiliki Proton baharu anda bersama Proton Negeri Sembilan.",
+  "Follow these 4 simple steps to own your new Proton, whether you live in Seremban, Senawang or Bahau.": "Ikuti 4 langkah mudah ini untuk memiliki Proton baharu anda, sama ada anda tinggal di Seremban, Senawang atau Bahau.",
   "Follow the guide to unlock your Proton.": "Ikuti panduan ini untuk memiliki Proton anda.",
   "Submit Document": "Hantar Dokumen",
   "Documents needed: IC and 3 months' payslips, or SSM and 3 months' bank statements if you own a business.":
@@ -81,7 +81,7 @@ const MS = {
     "Model terpilih sedia ada dalam stok. Ambil Proton anda di bilik pameran, atau tanya Akmar tentang penghantaran kepada anda.",
 
   /* gift */
-  "Exclusive Proton Merchandise Ready For You At Proton Negeri Sembilan": "Barangan Eksklusif Proton Menanti Anda Di Proton Negeri Sembilan",
+  "Exclusive Proton Merchandise Ready For You": "Barangan Eksklusif Proton Menanti Anda",
   "Enjoy free exclusive Proton merchandise when you purchase your Proton with Akmar.": "Nikmati barangan eksklusif Proton secara percuma apabila anda membeli Proton bersama Akmar.",
   "Free gift includes:": "Hadiah percuma termasuk:",
   "Tumbler": "Tumbler",
@@ -99,9 +99,15 @@ const MS = {
   /* contact, news */
   "Contact Details": "Maklumat Hubungan",
   "Navigate with Waze": "Navigasi dengan Waze",
+  "Showroom": "Bilik pameran",
+  "Call or WhatsApp:": "Telefon atau WhatsApp:",
+  "Mon–Sat: 8:30am – 6:00pm": "Isnin–Sabtu: 8:30 pagi – 6:00 petang",
+  "Sun & public holidays: 10:00am – 4:00pm": "Ahad & cuti umum: 10:00 pagi – 4:00 petang",
+  "Open in Google Maps": "Buka di Google Maps",
+  "WhatsApp 013-222 0788": "WhatsApp 013-222 0788",
   "Catch Up Our Latest News": "Ikuti Berita Terkini Kami",
   "VIEW ALL NEWS": "LIHAT SEMUA BERITA",
-  "Proton December Promo 2026: Save Up to RM13,000 at Proton Negeri Sembilan": "Promosi Proton Disember 2026: Jimat Sehingga RM13,000 di Proton Negeri Sembilan",
+  "Proton December Promo 2026: Save Up to RM13,000 in Negeri Sembilan": "Promosi Proton Disember 2026: Jimat Sehingga RM13,000 di Negeri Sembilan",
   "Thinking of a new Proton before the year closes? Here is how the Year-End Drive Fiesta rebates, trade-in rebates and bonuses add up on each model.":
     "Bercadang membeli Proton baharu sebelum tahun berakhir? Ini cara rebat Year-End Drive Fiesta, rebat trade-in dan bonus dikira bagi setiap model.",
   "Proton S70 RS 2027: Specs, Features and Launch Details": "Proton S70 RS 2027: Spesifikasi, Ciri dan Butiran Pelancaran",
@@ -153,7 +159,7 @@ const MS = {
   "Send via WhatsApp": "Hantar melalui WhatsApp",
 
   /* digital showroom */
-  "PROTON NEGERI SEMBILAN · DIGITAL SHOWROOM": "PROTON NEGERI SEMBILAN · BILIK PAMERAN DIGITAL",
+  "Proton Negeri Sembilan – New Proton Cars, Promos & Test Drives": "Proton Negeri Sembilan – Kereta Proton Baharu, Promosi & Pandu Uji",
   "Digital Showroom": "Bilik Pameran Digital",
   "The showroom,": "Bilik pameran,",
   "right on your phone": "terus di telefon anda",
@@ -205,8 +211,8 @@ const MS = {
   "Enquire on WhatsApp": "Tanya melalui WhatsApp",
 
   /* browser tab titles */
-  "Proton Negeri Sembilan | New Proton Cars, Promos & Test Drive": "Proton Negeri Sembilan | Kereta Proton Baharu, Promosi & Pandu Uji",
-  "Proton Car Loan Calculator Malaysia | Proton Negeri Sembilan": "Kalkulator Pinjaman Kereta Proton Malaysia | Proton Negeri Sembilan",
+  "Proton Negeri Sembilan | New Cars & Promos in Seremban": "Proton Negeri Sembilan | Kereta Baharu & Promosi di Seremban",
+  "Proton Loan Calculator | Proton Negeri Sembilan, Seremban": "Kalkulator Pinjaman Proton | Proton Negeri Sembilan, Seremban",
 
   /* accessibility labels */
   "Loan calculator": "Kalkulator pinjaman",

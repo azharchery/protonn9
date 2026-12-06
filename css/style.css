@@ -34,10 +34,14 @@ header{position:sticky;top:0;z-index:60;background:#000;color:#fff}
 
 /* ===== footer ===== */
 footer{background:#000;color:#fff;padding:50px 0 50px}
-.f-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;width:min(1160px,90%);margin:0 auto}
+.f-grid{display:grid;grid-template-columns:1.4fr 1.3fr 1fr;gap:40px;width:min(1160px,90%);margin:0 auto}
+footer address{font-style:normal;font-size:1rem;line-height:1.55;color:#d6d6d6;margin-bottom:12px}
+footer address b{color:#fff}
+footer .f-show p{font-size:1rem;margin-bottom:10px;color:#d6d6d6}
+footer .f-show a{text-decoration:underline;text-underline-offset:3px}
 footer .logo img{height:50px;margin-bottom:22px}
 footer p{font-size:1.05rem;font-weight:500;max-width:340px;line-height:1.5}
-footer h4{font-size:1.45rem;font-weight:700;text-transform:uppercase;margin-bottom:22px}
+footer h2{font-size:1.45rem;font-weight:700;text-transform:uppercase;margin-bottom:22px}
 footer ul{list-style:none;display:grid;gap:20px}
 footer li{font-size:1.05rem;font-weight:500}
 footer .links a{text-transform:uppercase}
@@ -119,7 +123,7 @@ footer a:hover{color:var(--blue)}
 .steps{display:grid;grid-template-columns:1fr 66px 1fr 66px 1fr 66px 1fr;align-items:center;margin-top:56px;width:min(1316px,94%);margin-left:auto;margin-right:auto}
 .step{background:#fff;padding:70px 20px 50px;height:100%;display:flex;flex-direction:column;align-items:center}
 .step svg{width:72px;height:72px;margin-bottom:46px;stroke:#111;fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
-.step h4{font-size:1.2rem;font-weight:600;text-transform:uppercase;margin-bottom:22px;color:#222}
+.step h3{font-size:1.2rem;font-weight:600;text-transform:uppercase;margin-bottom:22px;color:#222}
 .step p{font-size:1.02rem;line-height:1.35}
 .chev{display:grid;place-items:center}
 .chev svg{width:22px;height:40px;stroke:#111;fill:none;stroke-width:1.6}
@@ -175,7 +179,7 @@ html body{background:#000;color:#fff}
 html .panel{color:#111}                                   /* pop-up panel stays light */
 html .process{background:#0b0b0c}
 html .step{background:#161618;border:1px solid #262628}
-html .step h4{color:#fff}
+html .step h3{color:#fff}
 html .step p{color:#c9c9c9}
 html .step svg{stroke:#f2f2ee}
 html .chev svg{stroke:#777}

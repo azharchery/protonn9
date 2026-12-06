@@ -2,10 +2,12 @@
 const $ = id => document.getElementById(id);
 const rm = (n, d = 2) => "RM " + n.toLocaleString("en-MY", {minimumFractionDigits:d, maximumFractionDigits:d});
 const rm0 = n => "RM" + n.toLocaleString("en-MY", {minimumFractionDigits:2, maximumFractionDigits:2});
-const wa = msg => `https://api.whatsapp.com/send?phone=${AGENT.phone}&text=${encodeURIComponent(msg)}`;
+const wa = msg => `https://wa.me/${AGENT.phone}?text=${encodeURIComponent(msg)}`;
 const monthly = p => p * 0.9 * (1 + 0.03 * 9) / 108;
 const WA_SVG = '<svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.5-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.8-.9-3.2-2.4-3.9-3.4-.2-.3 0-.5.1-.6l.7-1c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>';
-const LOGO = `<img src="images/logo.png" alt="Proton Negeri Sembilan" onerror="this.outerHTML='<span class=txt>PROTON<small>NEGERI SEMBILAN</small></span>'">`;
+/* Google Analytics 4 events (gtag.js is loaded in each page's <head>) */
+const track = (name, params = {}) => { try { if (typeof gtag === "function") gtag("event", name, params); } catch (e) {} };
+const LOGO = `<img src="images/logo.png" alt="Proton Negeri Sembilan logo" onerror="this.outerHTML='<span class=txt>PROTON<small>NEGERI SEMBILAN</small></span>'">`;
 
 /* image with fallback (a function returning an element, or text for a placeholder box) */
 function pic(src, alt, cls, fallback){
@@ -43,7 +45,7 @@ $("site-header").outerHTML = `
       <a class="calc-ic" href="loan-calculator.html" aria-label="Loan calculator">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h.01M15.5 18h.01"/></svg>
       </a>
-      <button class="btn-slant" onclick="Panel.enquiry('Booking or test drive')">Book A Test Drive</button>
+      <a class="btn-slant" href="${wa(`Hi ${AGENT.name}, I'd like to book a test drive.`)}" target="_blank" rel="noopener" data-test-drive data-track-loc="header">Book A Test Drive</a>
     </div>
     <button class="burger" aria-label="Menu" onclick="$('menu').classList.toggle('open')">☰</button>
   </nav>
@@ -54,10 +56,17 @@ $("site-footer").outerHTML = `
   <div class="f-grid">
     <div>
       <a href="${HOME || "#top"}" class="logo">${LOGO}</a>
-      <p>${AGENT.fullName} is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving customers across Negeri Sembilan and throughout Malaysia from Bandar Sri Sendayan, Seremban.</p>
+      <p>${AGENT.fullName} is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers in Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin and Bahau, as well as Melaka, Sepang, Putrajaya and Bangi.</p>
+    </div>
+    <div class="f-show">
+      <h2>Showroom</h2>
+      <address><b>${AGENT.showroom}</b><br>${AGENT.address}</address>
+      <p>Call or WhatsApp: <a href="tel:+${AGENT.phone}" data-track-loc="footer">${AGENT.phoneLabel}</a></p>
+      <p>${AGENT.hours}</p>
+      <p><a href="${AGENT.maps}" target="_blank" rel="noopener">Google Maps</a> · <a href="${AGENT.waze}" target="_blank" rel="noopener">Waze</a></p>
     </div>
     <div>
-      <h4>Quick Links</h4>
+      <h2>Quick Links</h2>
       <ul class="links">
         <li><a href="${HOME}#cars">Car Models</a></li>
         <li><a href="${HOME}#agent">Sales Advisor</a></li>
@@ -68,9 +77,9 @@ $("site-footer").outerHTML = `
   <p class="copy">All Right Reserved @ 2026 Proton Negeri Sembilan.</p>
 </footer>
 <button class="to-top" id="toTop" aria-label="Back to top" onclick="scrollTo({top:0})"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
-<a class="float-wa" href="${wa(`Hi ${AGENT.name}, I'm interested in a Proton.`)}" target="_blank" rel="noopener" aria-label="WhatsApp ${AGENT.name}">${WA_SVG}</a>
+<a class="float-wa" href="${wa(`Hi ${AGENT.name}, I'm interested in a Proton.`)}" target="_blank" rel="noopener" aria-label="WhatsApp ${AGENT.name}" data-track-loc="floating_button">${WA_SVG}</a>
 <button class="bubble" aria-label="Chat with ${AGENT.name}" onclick="Panel.open()">
-  <span class="face"><img src="images/agent-avatar.jpg" alt="" onerror="this.onerror=function(){this.outerHTML='<span class=ini>${AGENT.name[0]}</span>'};this.src='images/agent.jpg'"></span>
+  <span class="face"><img src="images/agent-avatar.jpg" alt="Akmar Afiqah, Proton Sales Advisor" onerror="this.onerror=function(){this.outerHTML='<span class=ini>${AGENT.name[0]}</span>'};this.src='images/agent.jpg'"></span>
   <span class="hello"><b>Hello!</b>How can I help<br>you today?</span>
 </button>
 <aside class="panel" id="panel" aria-label="Find Your Next Car">
@@ -88,9 +97,9 @@ document.querySelectorAll("#menu a").forEach(a => a.addEventListener("click", ()
 
 /* ---------- "Find Your Next Car" panel ---------- */
 const ALL_MODELS = [
-  ...CARS.map(c => ({name:c.name, type:c.type, from:c.now, img:c.card, tag:"Promotion"})),
+  ...CARS.map(c => ({name:c.name, type:c.type, from:c.now, img:c.card, tag:"Promotion", alt:`Proton ${c.name} in Armour Silver, ${c.name === "X50" ? "rear three-quarter" : "side"} view`})),
   ...OTHER.map(o => ({name:o.name, type:o.type, from:o.from, img:o.img, tag:""})),
-  ...EMAS.map(e => ({name:e.name, type:"EV", from:e.variants[0][1], img:e.variants[0][2], remote:e.variants[0][3], tag:"EV"})),
+  ...EMAS.map(e => ({name:e.name, type:"EV", from:e.variants[0][1], img:e.variants[0][2], remote:e.variants[0][3], tag:"EV", alt:`Proton ${e.name} ${e.variants[0][0]}, front three-quarter view`})),
 ];
 const Panel = {
   el: () => $("panel"),
@@ -114,8 +123,8 @@ const Panel = {
       c.innerHTML = `<div class="pic">${m.tag ? `<span class="tag${m.tag==="EV"?" ev":""}">${m.tag === "EV" ? "Electric" : m.tag}</span>` : ""}</div>
         <div class="inf"><b>Proton ${m.name}</b><small>From <strong>${rm0(m.from)}</strong></small><br>
         <a href="#" onclick="Panel.enquiry('Car price','${m.name}');return false">View Details ›</a></div>`;
-      c.querySelector(".pic").append(m.remote ? picRemote(m.img, m.remote, "Proton " + m.name, "PROTON " + m.name.toUpperCase())
-                                              : pic(m.img, "Proton " + m.name, "", `<span class="ph" style="background:none">PROTON ${m.name.toUpperCase()}</span>`));
+      c.querySelector(".pic").append(m.remote ? picRemote(m.img, m.remote, m.alt || "Proton " + m.name, "PROTON " + m.name.toUpperCase())
+                                              : pic(m.img, m.alt || "Proton " + m.name, "", `<span class="ph" style="background:none">PROTON ${m.name.toUpperCase()}</span>`));
       $("pGrid").append(c);
     });
   },
@@ -140,6 +149,8 @@ const Panel = {
     const lines = [`Hi ${AGENT.name}, I have an enquiry.`, `Name: ${$("eName").value.trim() || "-"}`, `About: ${t}`];
     if ($("eCar").value) lines.push(`Car: ${$("eCar").value}`);
     if ($("eMsg").value.trim()) lines.push(`Message: ${$("eMsg").value.trim()}`);
+    track("whatsapp_click", {link_location: "enquiry_form", enquiry_topic: t});
+    if (t === "Booking or test drive") track("test_drive_click", {link_location: "enquiry_form_send", car: $("eCar").value || "not_specified"});
     open(wa(lines.join("\n")), "_blank");
   },
 };
@@ -150,7 +161,7 @@ function buildBanks(){
   const run = $("bRun"); if (!run) return;
   for (let k = 0; k < 2; k++) BANKS.forEach(([f, n, col]) => {
     const d = document.createElement("div"); d.className = "bank";
-    d.append(pic(f, n, "", () => Object.assign(document.createElement("span"), {className:"bname", textContent:n, style:`color:${col}`})));
+    d.append(pic(f, n + " logo", "", () => Object.assign(document.createElement("span"), {className:"bname", textContent:n, style:`color:${col}`})));
     run.append(d);
   });
 }
@@ -160,12 +171,28 @@ function buildBanks(){
   document.documentElement.dataset.theme = "digital";
   try { localStorage.removeItem("pns-theme"); } catch (e) {}
 
-  /* WhatsApp links in the sample sections */
-  document.querySelectorAll("[data-wa]").forEach(a => a.href = wa(a.dataset.wa));
   const m = document.getElementById("dxModels"), v = document.getElementById("dxVariants");
   if (m) m.textContent = CARS.length + EMAS.length;
   if (v) v.textContent = CARS.reduce((n, c) => n + c.variants.length, 0) + EMAS.reduce((n, e) => n + e.variants.length, 0);
 })();
+
+/* ---------- click tracking (GA4): WhatsApp, phone and test drive ----------
+   Test drive buttons are real WhatsApp links, so they still work without JavaScript;
+   with JavaScript they open the booking form in the panel instead. */
+document.addEventListener("click", e => {
+  const el = e.target.closest("a, button");
+  if (!el) return;
+  const where = el.dataset.trackLoc || el.closest("[id]")?.id || "page";
+  if (el.hasAttribute("data-test-drive")) {
+    e.preventDefault();
+    track("test_drive_click", {link_location: where, car: el.dataset.car || "not_specified"});
+    Panel.enquiry("Booking or test drive", el.dataset.car || "");
+    return;
+  }
+  const href = el.getAttribute("href") || "";
+  if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href)) track("whatsapp_click", {link_location: where});
+  else if (href.startsWith("tel:")) track("phone_click", {link_location: where});
+}, true);
 
 /* ---------- scroll motion: reveal on scroll, count-up, parallax, progress bar ---------- */
 (() => {
