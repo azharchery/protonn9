@@ -31,18 +31,17 @@ function picRemote(local, remote, alt, label){
 }
 
 /* ---------- header / footer / floating ---------- */
-const HOME = location.pathname.endsWith("loan-calculator.html") ? "index.html" : "";
 $("site-header").outerHTML = `
 <header>
   <nav class="nav">
-    <a href="${HOME || "#top"}" class="logo">${LOGO}</a>
+    <a href="#top" class="logo">${LOGO}</a>
     <ul class="menu" id="menu">
-      <li><a href="${HOME}#cars">Car Models</a></li>
-      <li><a href="${HOME}#news">News &amp; Promotions</a></li>
-      <li><a href="${HOME}#contact">Contacts</a></li>
+      <li><a href="#cars">Car Models</a></li>
+      <li><a href="#calculator">Loan Calculator</a></li>
+      <li><a href="#contact">Contacts</a></li>
     </ul>
     <div class="nav-r">
-      <a class="calc-ic" href="loan-calculator.html" aria-label="Loan calculator">
+      <a class="calc-ic" href="#calculator" aria-label="Loan calculator">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h.01M15.5 18h.01"/></svg>
       </a>
       <a class="btn-slant" href="${wa(`Hi ${AGENT.name}, I'd like to book a test drive.`)}" target="_blank" rel="noopener" data-test-drive data-track-loc="header">Book A Test Drive</a>
@@ -55,7 +54,7 @@ $("site-footer").outerHTML = `
 <footer>
   <div class="f-grid">
     <div>
-      <a href="${HOME || "#top"}" class="logo">${LOGO}</a>
+      <a href="#top" class="logo">${LOGO}</a>
       <p>${AGENT.fullName} is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers across Negeri Sembilan (Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin, Bahau, Gemas and Jempol) and nearby Sepang, Bangi, Semenyih, Kajang, Putrajaya, Alor Gajah, Melaka Tengah, Bentong, Temerloh and Segamat.</p>
     </div>
     <div class="f-show">
@@ -68,9 +67,9 @@ $("site-footer").outerHTML = `
     <div>
       <h2>Quick Links</h2>
       <ul class="links">
-        <li><a href="${HOME}#cars">Car Models</a></li>
-        <li><a href="${HOME}#agent">Sales Advisor</a></li>
-        <li><a href="${HOME}#news">News &amp; Promotions</a></li>
+        <li><a href="#cars">Car Models</a></li>
+        <li><a href="#agent">Sales Advisor</a></li>
+        <li><a href="#calculator">Loan Calculator</a></li>
       </ul>
     </div>
   </div>
@@ -203,12 +202,12 @@ document.addEventListener("click", e => {
   /* what moves, and how: up · left · right · zoom; children of a group come in one after another */
   const RULES = [
     ["main h2, .eyebrow, .kick, .process .sub, .d-head, .ev-head, .fine", "up"],
-    [".dx-card, .dx-stats > div, .deal, .step, .c-list li, .n-row > *, .calc, .contact .map", "up"],
+    [".dx-card, .dx-stats > div, .deal, .step, .c-list li, .calc, .contact .map", "up"],
     [".agent .photo", "left"],
     [".agent > div", "right"],
     [".banks, .hero .in", "zoom"]
   ];
-  const STAGGER = ".dx-grid, .dx-stats, .deals, .steps, .c-list, .n-row";
+  const STAGGER = ".dx-grid, .dx-stats, .deals, .steps, .c-list";
 
   root.classList.add("rv-on");
   const io = new IntersectionObserver(es => es.forEach(e => {

@@ -8,7 +8,7 @@
 const MS = {
   /* header, footer, floating */
   "Car Models": "Model Kereta",
-  "News & Promotions": "Berita & Promosi",
+  "Loan Calculator": "Kalkulator Pinjaman",
   "Contacts": "Hubungi",
   "Book A Test Drive": "Tempah Pandu Uji",
   "Quick Links": "Pautan Pantas",
@@ -60,10 +60,8 @@ const MS = {
 
   /* process */
   "New Proton cars, promotions and test drives in Seremban": "Kereta Proton baharu, promosi dan pandu uji di Seremban",
-  "Best Proton deals and promotions in Seremban": "Tawaran dan promosi Proton terbaik di Seremban",
   "Simple Process To Buy Your Dream Proton Vehicle": "Proses Mudah Untuk Memiliki Proton Idaman Anda",
   "Follow these 4 simple steps to own your new Proton, whether you live in Seremban, Senawang or Bahau.": "Ikuti 4 langkah mudah ini untuk memiliki Proton baharu anda, sama ada anda tinggal di Seremban, Senawang atau Bahau.",
-  "Follow the guide to unlock your Proton.": "Ikuti panduan ini untuk memiliki Proton anda.",
   "Submit Document": "Hantar Dokumen",
   "Documents needed: IC and 3 months' payslips, or SSM and 3 months' bank statements if you own a business.":
     "Dokumen diperlukan: IC dan slip gaji 3 bulan, atau SSM dan penyata bank 3 bulan jika anda memiliki perniagaan.",
@@ -77,7 +75,7 @@ const MS = {
   "Selected models are ready in stock. Collect your Proton at the showroom, or ask Akmar about delivery to you.":
     "Model terpilih sedia ada dalam stok. Ambil Proton anda di bilik pameran, atau tanya Akmar tentang penghantaran kepada anda.",
 
-  /* contact, news */
+  /* contact */
   "Contact Details": "Maklumat Hubungan",
   "Navigate with Waze": "Navigasi dengan Waze",
   "Showroom": "Bilik pameran",
@@ -86,26 +84,6 @@ const MS = {
   "Sun & public holidays: 10:00am – 4:00pm": "Ahad & cuti umum: 10:00 pagi – 4:00 petang",
   "Open in Google Maps": "Buka di Google Maps",
   "WhatsApp 019-688 5030": "WhatsApp 019-688 5030",
-  "Catch Up Our Latest News": "Ikuti Berita Terkini Kami",
-  "WhatsApp for Latest Promos": "WhatsApp untuk Promosi Terkini",
-  "Proton December Promo 2026: Save Up to RM13,000 in Negeri Sembilan": "Promosi Proton Disember 2026: Jimat Sehingga RM13,000 di Negeri Sembilan",
-  "Thinking of a new Proton before the year closes? Here is how the Year-End Drive Fiesta rebates, trade-in rebates and bonuses add up on each model.":
-    "Bercadang membeli Proton baharu sebelum tahun berakhir? Ini cara rebat Year-End Drive Fiesta, rebat trade-in dan bonus dikira bagi setiap model.",
-  "Proton S70 RS 2027: Specs, Features and Launch Details": "Proton S70 RS 2027: Spesifikasi, Ciri dan Butiran Pelancaran",
-  "The sportiest S70 yet brings bolder styling and more equipment. Here is what you get and how it compares with the regular S70.":
-    "S70 paling sporty setakat ini hadir dengan gaya lebih berani dan lebih banyak kelengkapan. Ini apa yang anda dapat dan perbandingannya dengan S70 biasa.",
-  "Proton Monthly Payment 2026: Instalments for Every Model": "Bayaran Bulanan Proton 2026: Ansuran untuk Setiap Model",
-  "Before you choose, ask one simple question: how much can I pay each month? Here are the estimates from Saga to X90.":
-    "Sebelum memilih, tanya satu soalan mudah: berapa yang saya mampu bayar setiap bulan? Ini anggaran dari Saga hingga X90.",
-  "Proton X90 2026: Price, Variants and Is It Worth Buying?": "Proton X90 2026: Harga, Varian dan Berbaloikah Dibeli?",
-  "A closer look at the 7-seater flagship SUV and which of the Lite, Prime and Prime X suits your family best.":
-    "Tinjauan lebih dekat SUV utama 7 tempat duduk dan varian Lite, Prime atau Prime X yang paling sesuai untuk keluarga anda.",
-  "Proton S70 Prime vs Lite 2026: Price, Specs, Differences": "Proton S70 Prime vs Lite 2026: Harga, Spesifikasi, Perbezaan",
-  "Two of the most popular S70 variants side by side, and what the upgrade really costs per month.":
-    "Dua varian S70 paling popular dibandingkan, dan kos sebenar naik taraf setiap bulan.",
-  "Proton X50 2026: The Turbo SUV for City Driving": "Proton X50 2026: SUV Turbo untuk Pemanduan Bandar",
-  "Why the X50 remains one of Malaysia's favourite SUVs, and how much you save this December.":
-    "Mengapa X50 kekal antara SUV kegemaran Malaysia, dan berapa yang anda jimat Disember ini.",
 
   /* panel */
   "Find Your Next Car": "Cari Kereta Anda Seterusnya",
@@ -162,11 +140,7 @@ const MS = {
   "variants to compare": "varian untuk dibanding",
   "browse anytime": "layari bila-bila masa",
 
-  /* loan calculator page */
-  "Proton Car Loan Calculator – Calculate Your Monthly Installment": "Kalkulator Pinjaman Kereta Proton – Kira Ansuran Bulanan Anda",
-  "Estimate your monthly Proton loan repayment with our Proton Car Loan Calculator by adjusting the vehicle price, loan amount, loan tenure and interest rate.":
-    "Anggarkan bayaran balik pinjaman Proton bulanan anda dengan Kalkulator Pinjaman Kereta Proton kami dengan melaraskan harga kenderaan, jumlah pinjaman, tempoh pinjaman dan kadar faedah.",
-  "Calculate Your Monthly Installment": "Kira Ansuran Bulanan Anda",
+  /* loan calculator */
   "FINANCING ESTIMATE": "ANGGARAN PEMBIAYAAN",
   "Proton Car Loan Calculator": "Kalkulator Pinjaman Kereta Proton",
   "Pick your model and adjust the figures to see your estimated monthly repayment.": "Pilih model anda dan laraskan angka untuk melihat anggaran bayaran bulanan.",
@@ -193,7 +167,6 @@ const MS = {
 
   /* browser tab titles */
   "Proton Negeri Sembilan | New Cars & Promos in Seremban": "Proton Negeri Sembilan | Kereta Baharu & Promosi di Seremban",
-  "Proton Loan Calculator | Proton Negeri Sembilan, Seremban": "Kalkulator Pinjaman Proton | Proton Negeri Sembilan, Seremban",
 
   /* accessibility labels */
   "Loan calculator": "Kalkulator pinjaman",

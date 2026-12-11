@@ -206,11 +206,10 @@ html .btn-slant.dark:hover{background:var(--red);color:#fff}
 html .agent .role{color:#fff}
 html .agent p{color:#d6d6d6}
 html .c-list svg{fill:#f2f2ee}
-html .post p{color:#aaa}
 html .ph{background:repeating-linear-gradient(45deg,#161618 0 12px,#1c1c1e 12px 24px);color:#777}
 html .map{border-radius:12px;filter:invert(.92) hue-rotate(180deg) brightness(.95) contrast(.9)}
 html .to-top{background:#1c1c1e;border-color:#333;color:#fff}
-/* loan calculator page */
+/* loan calculator */
 html .calc .eyebrow,html .calc>p,html .f .hint,html .num span,html .note{color:#a8a8a8}
 html .f select{background:#161618;color:#fff;border-color:#333}
 html input[type=range]{accent-color:#f2f2ee}

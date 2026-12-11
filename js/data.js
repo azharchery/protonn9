@@ -89,13 +89,3 @@ const EMAS = [
 ];
 
 const BANKS = [["bank-publicbank.png","PUBLIC BANK","#e2231a"],["bank-maybank.png","Maybank","#111"],["bank-hongleong.png","HongLeong Bank","#0d2a6b"],["bank-ambank.png","AmBank Group","#e4002b"],["bank-rhb.png","RHB","#0a5bb5"]];
-
-/* News cards: [title, summary, picture, picture description (alt text)] */
-const NEWS = [
-  ["Proton December Promo 2026: Save Up to RM13,000 in Negeri Sembilan","Thinking of a new Proton before the year closes? Here is how the Year-End Drive Fiesta rebates, trade-in rebates and bonuses add up on each model.","hero-x70.webp","Proton X70 in Marine Blue, front three-quarter view on a city highway"],
-  ["Proton S70 RS 2027: Specs, Features and Launch Details","The sportiest S70 yet brings bolder styling and more equipment. Here is what you get and how it compares with the regular S70.","hero-s70rs.webp","Proton S70 RS in Snow White, front three-quarter view on a race circuit"],
-  ["Proton Monthly Payment 2026: Instalments for Every Model","Before you choose, ask one simple question: how much can I pay each month? Here are the estimates from Saga to X90.","hero-saga.webp","Proton Saga in Ruby Red, front three-quarter view outside a stadium"],
-  ["Proton X90 2026: Price, Variants and Is It Worth Buying?","A closer look at the 7-seater flagship SUV and which of the Lite, Prime and Prime X suits your family best.","hero-x90.webp","Proton X90 in Quartz Black, side view at a mountain campsite"],
-  ["Proton S70 Prime vs Lite 2026: Price, Specs, Differences","Two of the most popular S70 variants side by side, and what the upgrade really costs per month.","hero-s70.webp","Proton S70 in Quartz Black, front three-quarter view in a garage"],
-  ["Proton X50 2026: The Turbo SUV for City Driving","Why the X50 remains one of Malaysia's favourite SUVs, and how much you save this December.","hero-x50.webp","Proton X50 in Teal Bayou Green, rear three-quarter view on a race track"],
-];
