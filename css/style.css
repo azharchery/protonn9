@@ -107,7 +107,8 @@ footer a:hover{color:var(--blue)}
 .pcar .inf b{display:block;font-size:.9rem}
 .pcar .inf small{font-size:.75rem;color:#555}
 .pcar .inf small strong{color:#111}
-.pcar .inf a{display:inline-block;margin-top:6px;font-size:.78rem;font-weight:700}
+.pcar .inf a,.pcar .inf .vd{display:inline-block;margin-top:6px;font-size:.78rem;font-weight:700}
+.pcar .inf .vd{background:none;border:0;padding:0;font-family:inherit;color:inherit;cursor:pointer}
 .fld{margin-bottom:14px}
 .fld label{display:block;font-size:.82rem;font-weight:700;margin-bottom:6px}
 .fld label i{font-style:normal;font-weight:400;color:#888}
@@ -204,7 +205,6 @@ html .btn-slant.dark{background:#fff;color:#000}
 html .btn-slant.dark:hover{background:var(--red);color:#fff}
 html .agent .role{color:#fff}
 html .agent p{color:#d6d6d6}
-html .agent .count-l{color:#fff}
 html .c-list svg{fill:#f2f2ee}
 html .post p{color:#aaa}
 html .ph{background:repeating-linear-gradient(45deg,#161618 0 12px,#1c1c1e 12px 24px);color:#777}

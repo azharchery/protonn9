@@ -14,7 +14,6 @@ const AGENT = {
   waze: "https://waze.com/ul/hw22rjqszj",
   map: "https://maps.google.com/maps?q=2.673645,101.8390774+(Proton+Sendayan+3S)&z=17&output=embed",
 };
-const HAPPY_CLIENTS = 0;   // e.g. 100 shows "100+ Happy Client"; 0 hides it
 
 /* Promo posters (4:5). If images/<file> exists it is used, otherwise a poster is drawn. */
 const POSTERS = [

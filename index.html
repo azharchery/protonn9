@@ -372,8 +372,7 @@ gtag("config", "G-6BBFM2608K");
 .agent .role{font-weight:600;font-size:1.2rem}
 .agent h2{font-size:clamp(3rem,5.6vw,4.5rem);font-weight:600;color:var(--blue);text-transform:uppercase;line-height:1.1;margin:6px 0 16px}
 .agent p{font-size:1.12rem;margin-bottom:22px;color:#111;line-height:1.45}
-.agent .count{font-size:4.4rem;font-weight:600;color:var(--blue);line-height:1;margin-top:20px}
-.agent .count-l{font-weight:500;font-size:1.12rem;margin-top:10px}
+.agent p:last-child{margin-bottom:0}
 
 /* ===== contact ===== */
 #contact{padding:40px 0 80px}
@@ -457,16 +456,12 @@ gtag("config", "G-6BBFM2608K");
 <!-- SALES ADVISOR -->
 <section id="agent">
   <div class="agent">
-    <img class="photo" src="images/agent.jpg" alt="Akmar Afiqah, Proton Sales Advisor, standing beside a white Proton S70 in the showroom" onerror="this.outerHTML='<div class=\'photo ph\' style=\'justify-self:end;width:100%;max-width:460px;aspect-ratio:458/620\'>Agent photo<br>images/agent.jpg</div>'">
+    <img class="photo" src="images/agent.jpg" alt="Akmar Afiqah, Proton Sales Advisor, standing beside a white Proton S70 in the showroom" onerror="this.style.display='none'">
     <div>
-      <p class="role">PROTON SALES ADVISOR:</p>
+      <p class="role">PROTON SALES ADVISOR</p>
       <h2>Akmar Afiqah</h2>
       <p>Akmar Afiqah is a dedicated Proton Sales Advisor at the Proton Sendayan 3S showroom in Bandar Sri Sendayan, Seremban, looking after buyers all over Negeri Sembilan, from Seremban and Senawang to Nilai, Port Dickson and Bahau, as well as customers from neighbouring Selangor, Putrajaya, Melaka, Pahang and Johor. Customers know her for friendly service, solid product knowledge and a customer-first approach, and she takes the time to understand each buyer's needs before recommending the Proton that fits their lifestyle and budget.</p>
       <p>From the first consultation and test drive to loan approval, delivery and after-sales support, she keeps the whole process smooth, transparent and stress-free. Her honest advice and long-term care are why customers trust her when buying their next Proton.</p>
-      <div id="countBox" hidden>
-        <div class="count"><span id="count">0</span>+</div>
-        <div class="count-l">Happy Client</div>
-      </div>
     </div>
   </div>
 </section>
@@ -524,7 +519,7 @@ gtag("config", "G-6BBFM2608K");
 <section id="news">
   <div class="wrap">
     <h2>Catch Up Our Latest News</h2>
-    <a class="all" id="allNews" href="https://wa.me/60196885030?text=Hi%20Akmar%2C%20may%20I%20know%20the%20latest%20Proton%20news%20and%20promotions%3F" target="_blank" rel="noopener" data-track-loc="news">VIEW ALL NEWS</a>
+    <a class="all" id="allNews" href="https://wa.me/60196885030?text=Hi%20Akmar%2C%20may%20I%20know%20the%20latest%20Proton%20news%20and%20promotions%3F" target="_blank" rel="noopener" data-track-loc="news">WhatsApp for Latest Promos</a>
     <div class="n-row" id="nRow"></div>
   </div>
 </section>
@@ -655,16 +650,6 @@ EMAS.forEach(e => {
   show();
   $("evDeals").append(el);
 });
-
-/* ===== happy client counter ===== */
-if (HAPPY_CLIENTS > 0){
-  $("countBox").hidden = false;
-  new IntersectionObserver((es, o) => es.forEach(e => {
-    if (!e.isIntersecting) return; o.disconnect();
-    const t0 = performance.now(), step = now => { const k = Math.min(1, (now - t0) / 1500); $("count").textContent = Math.round(HAPPY_CLIENTS * k); if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  }), {threshold:.5}).observe($("countBox"));
-}
 
 /* ===== banks, customers ===== */
 buildBanks();

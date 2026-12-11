@@ -37,7 +37,7 @@ $("site-header").outerHTML = `
   <nav class="nav">
     <a href="${HOME || "#top"}" class="logo">${LOGO}</a>
     <ul class="menu" id="menu">
-      <li><a href="${HOME}#cars" class="on">Car Models</a></li>
+      <li><a href="${HOME}#cars">Car Models</a></li>
       <li><a href="${HOME}#news">News &amp; Promotions</a></li>
       <li><a href="${HOME}#contact">Contacts</a></li>
     </ul>
@@ -70,11 +70,11 @@ $("site-footer").outerHTML = `
       <ul class="links">
         <li><a href="${HOME}#cars">Car Models</a></li>
         <li><a href="${HOME}#agent">Sales Advisor</a></li>
-        <li><a href="${HOME}#news">News &amp; Promotion</a></li>
+        <li><a href="${HOME}#news">News &amp; Promotions</a></li>
       </ul>
     </div>
   </div>
-  <p class="copy">All Right Reserved @ 2026 Proton Negeri Sembilan.</p>
+  <p class="copy">All Rights Reserved © 2026 Proton Negeri Sembilan.</p>
 </footer>
 <button class="to-top" id="toTop" aria-label="Back to top" onclick="scrollTo({top:0})"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 <a class="float-wa" href="${wa(`Hi ${AGENT.name}, I'm interested in a Proton.`)}" target="_blank" rel="noopener" aria-label="WhatsApp ${AGENT.name}" data-track-loc="floating_button">${WA_SVG}</a>
@@ -122,7 +122,7 @@ const Panel = {
       const c = document.createElement("div"); c.className = "pcar";
       c.innerHTML = `<div class="pic">${m.tag ? `<span class="tag${m.tag==="EV"?" ev":""}">${m.tag === "EV" ? "Electric" : m.tag}</span>` : ""}</div>
         <div class="inf"><b>Proton ${m.name}</b><small>From <strong>${rm0(m.from)}</strong></small><br>
-        <a href="#" onclick="Panel.enquiry('Car price','${m.name}');return false">View Details ›</a></div>`;
+        <button type="button" class="vd" onclick="Panel.enquiry('Car price','${m.name}')">View Details ›</button></div>`;
       c.querySelector(".pic").append(m.remote ? picRemote(m.img, m.remote, m.alt || "Proton " + m.name, "PROTON " + m.name.toUpperCase())
                                               : pic(m.img, m.alt || "Proton " + m.name, "", `<span class="ph" style="background:none">PROTON ${m.name.toUpperCase()}</span>`));
       $("pGrid").append(c);

@@ -52,7 +52,7 @@ html[data-theme="digital"] .ev-tag{color:#7fe0ff;background:rgba(0,194,255,.1);b
 html[data-theme="digital"] .deal .body{color:#7fe0ff}
 
 /* agent, process, contact, news */
-html[data-theme="digital"] .agent h2,html[data-theme="digital"] .agent .count{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="digital"] .agent h2{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 html[data-theme="digital"] .agent .photo{border-radius:28px;border:1px solid rgba(0,194,255,.3);box-shadow:0 0 60px rgba(0,194,255,.15)}
 html[data-theme="digital"] .process{background:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(106,92,255,.14),transparent 70%),#070a12}
 html[data-theme="digital"] .step{background:rgba(255,255,255,.04);border:1px solid rgba(0,194,255,.2);border-radius:22px}

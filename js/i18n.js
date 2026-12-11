@@ -9,12 +9,11 @@ const MS = {
   /* header, footer, floating */
   "Car Models": "Model Kereta",
   "News & Promotions": "Berita & Promosi",
-  "News & Promotion": "Berita & Promosi",
   "Contacts": "Hubungi",
   "Book A Test Drive": "Tempah Pandu Uji",
   "Quick Links": "Pautan Pantas",
   "Sales Advisor": "Penasihat Jualan",
-  "All Right Reserved @ 2026 Proton Negeri Sembilan.": "Hak Cipta Terpelihara @ 2026 Proton Negeri Sembilan.",
+  "All Rights Reserved © 2026 Proton Negeri Sembilan.": "Hak Cipta Terpelihara © 2026 Proton Negeri Sembilan.",
   "Akmar Afiqah is a Sales Advisor at Proton Sendayan 3S, under LHM Group, specialising in PROTON and PROTON e.MAS vehicles, serving buyers across Negeri Sembilan (Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin, Bahau, Gemas and Jempol) and nearby Sepang, Bangi, Semenyih, Kajang, Putrajaya, Alor Gajah, Melaka Tengah, Bentong, Temerloh and Segamat.":
     "Akmar Afiqah ialah Penasihat Jualan di Proton Sendayan 3S, di bawah LHM Group, yang pakar dalam kenderaan PROTON dan PROTON e.MAS, melayani pembeli di seluruh Negeri Sembilan (Seremban, Senawang, Nilai, Port Dickson, Rembau, Kuala Pilah, Tampin, Bahau, Gemas dan Jempol) serta kawasan berhampiran seperti Sepang, Bangi, Semenyih, Kajang, Putrajaya, Alor Gajah, Melaka Tengah, Bentong, Temerloh dan Segamat.",
   "Hello!": "Helo!",
@@ -53,9 +52,7 @@ const MS = {
     "Harga dipaparkan ialah harga atas jalan (OTR) tanpa insurans untuk Semenanjung Malaysia, berdasarkan proton.com. Rebat sah sehingga 31 Dis 2026. Rebat trade-in dan bonus tertakluk kepada kelayakan; terma dan syarat dikenakan. *Ansuran bulanan ialah anggaran berdasarkan bayaran pendahuluan 10% selama 9 tahun pada faedah rata 3.0%. Angka sebenar tertakluk kepada kelulusan bank. Harga e.MAS ialah harga atas jalan tanpa insurans untuk Semenanjung Malaysia, selepas rebat asas yang dipaparkan. Pilihan warna bergantung kepada varian.",
 
   /* sales advisor */
-  "PROTON SALES ADVISOR:": "PENASIHAT JUALAN PROTON:",
-  "Agent photo": "Foto penasihat",
-  "Happy Client": "Pelanggan Gembira",
+  "PROTON SALES ADVISOR": "PENASIHAT JUALAN PROTON",
   "Akmar Afiqah is a dedicated Proton Sales Advisor at the Proton Sendayan 3S showroom in Bandar Sri Sendayan, Seremban, looking after buyers all over Negeri Sembilan, from Seremban and Senawang to Nilai, Port Dickson and Bahau, as well as customers from neighbouring Selangor, Putrajaya, Melaka, Pahang and Johor. Customers know her for friendly service, solid product knowledge and a customer-first approach, and she takes the time to understand each buyer's needs before recommending the Proton that fits their lifestyle and budget.":
     "Akmar Afiqah ialah Penasihat Jualan Proton yang komited di bilik pameran Proton Sendayan 3S, Bandar Sri Sendayan, Seremban, melayani pembeli di seluruh Negeri Sembilan, dari Seremban dan Senawang hingga Nilai, Port Dickson dan Bahau, serta pelanggan dari negeri jiran Selangor, Putrajaya, Melaka, Pahang dan Johor. Pelanggan mengenalinya kerana layanan mesra, pengetahuan produk yang mantap dan sikap mengutamakan pelanggan. Beliau meluangkan masa memahami keperluan setiap pembeli sebelum mencadangkan Proton yang sesuai dengan gaya hidup dan bajet mereka.",
   "From the first consultation and test drive to loan approval, delivery and after-sales support, she keeps the whole process smooth, transparent and stress-free. Her honest advice and long-term care are why customers trust her when buying their next Proton.":
@@ -90,7 +87,7 @@ const MS = {
   "Open in Google Maps": "Buka di Google Maps",
   "WhatsApp 019-688 5030": "WhatsApp 019-688 5030",
   "Catch Up Our Latest News": "Ikuti Berita Terkini Kami",
-  "VIEW ALL NEWS": "LIHAT SEMUA BERITA",
+  "WhatsApp for Latest Promos": "WhatsApp untuk Promosi Terkini",
   "Proton December Promo 2026: Save Up to RM13,000 in Negeri Sembilan": "Promosi Proton Disember 2026: Jimat Sehingga RM13,000 di Negeri Sembilan",
   "Thinking of a new Proton before the year closes? Here is how the Year-End Drive Fiesta rebates, trade-in rebates and bonuses add up on each model.":
     "Bercadang membeli Proton baharu sebelum tahun berakhir? Ini cara rebat Year-End Drive Fiesta, rebat trade-in dan bonus dikira bagi setiap model.",
