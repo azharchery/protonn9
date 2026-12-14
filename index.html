@@ -260,6 +260,7 @@ gtag("config", "G-6BBFM2608K");
 /* ===== posters ===== */
 .posters{position:relative;background:#000;overflow:hidden}
 .p-track{display:flex;transition:transform .6s ease}
+.p-track{aspect-ratio:12/4.78} /* reserve poster height before the posters load (stops the page jumping) */
 .p-slide{flex:0 0 33.333%;border-right:1px solid rgba(255,255,255,.12)}
 .p-slide>img,.poster{width:100%;aspect-ratio:4/4.78;object-fit:cover}
 .poster{position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;text-align:center;padding:4.5% 5% 3.5%;
@@ -414,6 +415,7 @@ input[type=range]{width:100%;accent-color:#111;height:4px}
 
 @media (max-width:1000px){
   .p-slide{flex-basis:50%}
+  .p-track{aspect-ratio:8/4.78}
   .deals{grid-template-columns:1fr 1fr}
   .agent,.contact{grid-template-columns:1fr;gap:40px}
   .agent .photo{justify-self:center}
@@ -423,6 +425,7 @@ input[type=range]{width:100%;accent-color:#111;height:4px}
 }
 @media (max-width:620px){
   .p-slide{flex-basis:100%}
+  .p-track{aspect-ratio:4/4.78}
   .deals{grid-template-columns:1fr}
   .calc{padding:28px 18px 22px;border-radius:18px}
   .calc h2{font-size:1.6rem}
